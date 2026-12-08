@@ -11,7 +11,10 @@
     apr_trimestre: 'data/apropiere_trimestre.csv',
     apr_centre: 'data/apropiere_centre.csv',
     scor_parlamentari: 'data/scor_parlamentari.csv',
-    scor_prior: 'data/scor_prior.csv'
+    scor_prior: 'data/scor_prior.csv',
+    profil_legi: 'data/profil_legi.csv',
+    profil_divergente: 'data/profil_divergente.csv',
+    profil_finale: 'data/profil_finale.csv'
   };
   const store = {};      // nume -> {status, data}
   const calcs = {};      // nume -> {inputs, fn}

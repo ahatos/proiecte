@@ -20,6 +20,8 @@ Toate cifrele provin din listele nominale de vot descărcate de pe [cdep.ro](htt
 | `proiecte.csv` | proiectele cele mai divizante pe partid, cu temă și context de presă |
 | `apropiere_*.csv` | acordul blocurilor și al parlamentarilor SOS RO, UPR, PACE, neafiliați cu partidele mari |
 | `scor_parlamentari.csv`, `scor_prior.csv` | voturile de departajare pe parlamentar și parametrii modelului beta-binomial |
+| `profil_finale.csv` | voturile finale pe legi exprimate, comparabile și diferite de grup, pe mandat |
+| `profil_divergente.csv`, `profil_legi.csv` | fiecare vot final pe lege la care un parlamentar a votat altfel decât majoritatea grupului, plus lista acestor voturi (dată, cod, titlu, link) |
 | `metodologie.csv` | definiții, surse și corecții |
 
 Metodologia completă e descrisă în pagină (secțiunile „Cum am calculat…” și „Metodologie”).

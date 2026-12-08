@@ -252,6 +252,17 @@
   </div>
 </section>
 
+<section class="dv-sec" id="profil">
+  <h2>Profilul fiecărui parlamentar</h2>
+  <p class="dv-muted">Caută orice deputat sau senator: grupul, câte voturi a exprimat, cât de des a votat ca majoritatea grupului și lista legilor la care, la votul final, a votat altfel decât partidul.</p>
+  <div class="dv-prof-search">
+    <input type="search" id="profil-cauta" class="dv-input" list="profil-nume" placeholder="Nume parlamentar, de ex. Grindeanu" autocomplete="off" aria-label="Caută un parlamentar">
+    <datalist id="profil-nume" data-draw="profil-lista"></datalist>
+  </div>
+  <div class="dv-sug-box" data-draw="profil-sugestii" id="profil-sugestii"></div>
+  <div class="dv-card dv-prof" data-draw="profil" id="profil-card" aria-live="polite"></div>
+</section>
+
 <section class="dv-sec" id="bihor">
   <h2>Parlamentarii de Bihor</h2>
   <div class="dv-tablewrap">
@@ -287,5 +298,6 @@
 <script src="js/desene.js"></script>
 <script src="js/apropieri.js"></script>
 <script src="js/scoruri.js"></script>
+<script src="js/profil.js"></script>
 </body>
 </html>
