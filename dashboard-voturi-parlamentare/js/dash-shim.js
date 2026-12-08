@@ -63,7 +63,7 @@
   function invalidate() {
     if (pending) return;
     pending = true;
-    requestAnimationFrame(() => { pending = false; Object.keys(draws).forEach(run); });
+    setTimeout(() => { pending = false; Object.keys(draws).forEach(run); }, 0);
   }
 
   window.dash = {
