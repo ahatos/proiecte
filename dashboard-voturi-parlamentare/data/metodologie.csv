@@ -1,0 +1,10 @@
+cheie,valoare
+Perioada,1 ianuarie 2025 – 25 noiembrie 2026 (ultimul vot descărcat)
+Corpus,"3.381 de voturi electronice nominale: 2.014 din Camera Deputaților și din ședințele comune (cdep.ro, fără cele 10 voturi-test) și 1.367 din plenul Senatului (senat.ro). 473 de mandate, inclusiv cele încheiate."
+Voturi exprimate,"Opțiuni pentru, împotrivă sau abținere. „Nu a votat” = prezent la vot, dar fără opțiune exprimată; absențele nu sunt numărate."
+Voturi comparabile,"Voturi exprimate când grupul parlamentarului (din aceeași Cameră) are o opțiune susținută de peste 50% din voturile exprimate ale membrilor. Situațiile fără majoritate sunt numărate separat."
+Afilierea,"Grupul afișat este cel de la ultimul vot al parlamentarului. Comparația folosește doar voturile date ca membru al acestui grup; pentru neafiliați, toate voturile din perioadele în care au fost într-un grup. În ședințele comune sunt comparați membrii grupului din aceeași Cameră."
+Diferențe și pondere,Un vot diferit are altă opțiune decât majoritatea strictă a grupului. Pondere = voturi diferite / voturi comparabile.
+Clasamentul proiectelor,"Doar voturile finale pe legi: la Cameră, voturile marcate „Vot final” pe proiecte PL-x; la Senat, voturile finale, pe rapoarte de respingere și pe legi de aprobare a ordonanțelor. Pentru fiecare proiect și grup se păstrează votul cel mai divizat. Divergență = voturi exprimate minus numărul opțiunii celei mai frecvente. Lista cuprinde primele 10 proiecte ale fiecărui grup și pe cele la egalitate cu al zecelea."
+Corecții față de Transparenta.eu,"Platforma acoperea incomplet plenul Senatului (lipseau aproximativ 55.000 de voturi individuale ale senatorilor) și clasifica drept „vot final” și voturi pe amendamente, pe timpul de dezbatere sau pe ordinea de zi. Ambele probleme au fost corectate prin descărcarea directă a listelor nominale."
+Surse,cdep.ro (Voturi electronice) și senat.ro (Voturi plen); context de presă pentru fiecare proiect din clasament.

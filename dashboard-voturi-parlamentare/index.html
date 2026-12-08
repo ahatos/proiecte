@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voturi parlamentare 2025–2026: disciplina de grup și legile care au divizat partidele</title>
+<meta name="description" content="Disciplina de vot a grupurilor parlamentare, proiectele care au divizat PNL, USR, PSD și AUR, apropierile de vot ale SOS RO, UPR și neafiliaților și scorul de apropiere al fiecărui parlamentar. Date: voturile nominale cdep.ro și senat.ro, ianuarie 2025 – noiembrie 2026.">
+<link rel="stylesheet" href="css/tema.css">
+<link rel="stylesheet" href="css/stil.css">
+<script src="js/d3.min.js"></script>
+</head>
+<body>
+<div class="dv" lang="ro">
+
+<header class="dv-head" id="antet">
+  <p class="dv-muted">Voturi nominale în Camera Deputaților și Senat · 1 ianuarie 2025 – 25 noiembrie 2026 · 3.381 de voturi electronice, de pe cdep.ro și senat.ro</p>
+  <h1>Cât de unite votează partidele și pe ce legi s-au rupt PNL, USR, PSD și AUR</h1>
+  <p class="dv-lede" data-draw="lede">—</p>
+</header>
+
+<section class="dv-sec" id="indicatori">
+  <div class="dv-kpis">
+    <div class="dv-card dv-kpi" id="kpi-PNL">
+      <div class="dv-kpi-top"><span class="dv-dot" data-draw="dot" data-party="PNL"></span>PNL</div>
+      <div class="dv-kpi-val" data-draw="cell" data-source="grupuri" data-field="rata_pct" data-where="grup=PNL" data-fmt="pct">—</div>
+      <div class="dv-muted">voturi diferite de majoritatea grupului · mediană individuală <span data-draw="cell" data-source="grupuri" data-field="mediana_pct" data-where="grup=PNL" data-fmt="pct">—</span> · <span data-draw="cell" data-source="grupuri" data-field="mandate" data-where="grup=PNL">—</span> mandate</div>
+    </div>
+    <div class="dv-card dv-kpi" id="kpi-USR">
+      <div class="dv-kpi-top"><span class="dv-dot" data-draw="dot" data-party="USR"></span>USR</div>
+      <div class="dv-kpi-val" data-draw="cell" data-source="grupuri" data-field="rata_pct" data-where="grup=USR" data-fmt="pct">—</div>
+      <div class="dv-muted">voturi diferite de majoritatea grupului · mediană individuală <span data-draw="cell" data-source="grupuri" data-field="mediana_pct" data-where="grup=USR" data-fmt="pct">—</span> · <span data-draw="cell" data-source="grupuri" data-field="mandate" data-where="grup=USR">—</span> mandate</div>
+    </div>
+    <div class="dv-card dv-kpi" id="kpi-PSD">
+      <div class="dv-kpi-top"><span class="dv-dot" data-draw="dot" data-party="PSD"></span>PSD</div>
+      <div class="dv-kpi-val" data-draw="cell" data-source="grupuri" data-field="rata_pct" data-where="grup=PSD" data-fmt="pct">—</div>
+      <div class="dv-muted">voturi diferite de majoritatea grupului · mediană individuală <span data-draw="cell" data-source="grupuri" data-field="mediana_pct" data-where="grup=PSD" data-fmt="pct">—</span> · <span data-draw="cell" data-source="grupuri" data-field="mandate" data-where="grup=PSD">—</span> mandate</div>
+    </div>
+    <div class="dv-card dv-kpi" id="kpi-AUR">
+      <div class="dv-kpi-top"><span class="dv-dot" data-draw="dot" data-party="AUR"></span>AUR</div>
+      <div class="dv-kpi-val" data-draw="cell" data-source="grupuri" data-field="rata_pct" data-where="grup=AUR" data-fmt="pct">—</div>
+      <div class="dv-muted">voturi diferite de majoritatea grupului · mediană individuală <span data-draw="cell" data-source="grupuri" data-field="mediana_pct" data-where="grup=AUR" data-fmt="pct">—</span> · <span data-draw="cell" data-source="grupuri" data-field="mandate" data-where="grup=AUR">—</span> mandate</div>
+    </div>
+  </div>
+  <p class="dv-muted">Rata = voturi diferite de majoritatea strictă a grupului / voturi comparabile, cumulat pe toți membrii grupului, din toate voturile nominale ale Camerei, ale Senatului și ale ședințelor comune. Fiecare parlamentar e socotit în grupul de la ultimul său vot, doar pentru voturile date ca membru al acelui grup. Mediana arată parlamentarul „tipic”; o rată mult peste mediană înseamnă că disidența e concentrată la câțiva oameni.</p>
+</section>
+
+<section class="dv-sec" id="grupuri">
+  <h2>Disciplina de vot, pe grupuri parlamentare</h2>
+  <p class="dv-muted">Ponderea voturilor diferite de majoritatea grupului, toate grupurile. Cele patru partide analizate sunt colorate.</p>
+  <div class="dv-chart" data-draw="bar-grupuri" id="grafic-grupuri" style="min-height:300px"></div>
+  <p class="dv-muted">„Neafiliați” grupează parlamentarii fără grup la ultimul vot; voturile lor sunt comparate cu grupul din care făceau parte la momentul votului. PACE nu mai apare: membrii săi au trecut, până în noiembrie 2026, în alte grupuri.</p>
+</section>
+
+<section class="dv-sec" id="individual">
+  <h2>Cât de diferit votează fiecare parlamentar</h2>
+  <p class="dv-muted">Fiecare punct e un parlamentar cu cel puțin 100 de voturi comparabile; linia verticală e mediana grupului. Atinge un punct pentru nume.</p>
+  <div class="dv-chart" data-draw="strip" id="grafic-individual" style="min-height:280px"></div>
+</section>
+
+<section class="dv-sec" id="teme">
+  <h2>Pe ce teme s-au divizat PNL, USR, PSD și AUR</h2>
+  <p class="dv-analysis">Pentru fiecare grup am luat, din toate voturile finale pe legi de la Cameră și Senat, cele 10 proiecte cu cel mai divizat vot (cele mai multe voturi în afara opțiunii dominante a grupului), plus cele la egalitate cu al zecelea, le-am încadrat tematic și am căutat în presă contextul fiecăruia. Tabelul arată câte voturi „în afara liniei” a produs fiecare temă; atinge o celulă pentru proiecte.</p>
+  <div class="dv-card">
+    <div class="dv-heat" data-draw="heat" id="harta-teme" role="img" aria-label="Voturi în afara opțiunii dominante, pe teme și partide"></div>
+  </div>
+  <div class="dv-findings" id="concluzii">
+    <div class="dv-card"><h3>Economia rupe PNL</h3><p class="dv-ctx">Liberalii se divid mai ales pe proiecte fiscale și de sprijin sectorial: două modificări ale Codului fiscal, TVA redus la hrana albinelor, programul de investiții pentru cele șase județe în tranziție justă (inițiat de deputați PSD), camerele de comerț și guvernanța companiilor de stat. Tiparul e ezitarea: o parte votează pentru, restul se abține. La Senat apar și legea vânătorii, propusă chiar de deputați PNL, și o inițiativă AUR pe legea sportului.</p></div>
+    <div class="dv-card"><h3>USR se abține, nu votează contra</h3><p class="dv-ctx">Aproape toate fracturile USR sunt între „pentru” și „abținere”, pe legi simbolice (Centenarul PNȚ, zile și ani comemorativi), pe mediu (cota de urși, strategia de biodiversitate) și pe ordine publică (bere pe stadioane). La Senat, grupul s-a împărțit chiar pe o inițiativă proprie, Aplicația Mobilă Unică.</p></div>
+    <div class="dv-card"><h3>PSD: memorie, instituții, pensii</h3><p class="dv-ctx">Cel mai unit dintre cele patru grupuri se fisurează pe legi simbolice sau de memorie (Centenarul PNȚ, Ziua Sătmarului, 10 Mai zi liberă, „Legea Vexler”), pe propriile reguli instituționale (Palatul Parlamentului) și, la Senat, pe bani publici: o inițiativă PSD pe legea pensiilor, respinsă cu votul a 22 de senatori PSD, și plafonarea sporurilor bugetarilor.</p></div>
+    <div class="dv-card"><h3>AUR: justiție, identitate, sănătate</h3><p class="dv-ctx">Grupul AUR s-a împărțit pe modificări ale Codului penal și ale legii CSM, pe o ordonanță de sănătate și chiar pe propunerea co-semnată de parlamentari AUR care ar fi abrogat legislația antiextremistă. Disidența e concentrată la câțiva parlamentari, mai ales senatori: mediana individuală e mult sub rata grupului.</p></div>
+  </div>
+  <p class="dv-muted">Proiecte care au divizat mai multe partide: modificarea Legii 4/2008 (stadioane) și a Legii sportului 69/2000 (PNL și USR la Cameră; la Senat, o inițiativă AUR pe aceeași lege a divizat din nou PNL), Centenarul PNȚ (PSD la Senat, USR la Cameră), terenul SCDA Suceava (AUR și USR).</p>
+  <nav class="dv-nav" aria-label="Partide">
+    <button type="button" data-jump="partid-PNL"><span class="dv-dot" data-draw="dot" data-party="PNL"></span>PNL</button>
+    <button type="button" data-jump="partid-USR"><span class="dv-dot" data-draw="dot" data-party="USR"></span>USR</button>
+    <button type="button" data-jump="partid-PSD"><span class="dv-dot" data-draw="dot" data-party="PSD"></span>PSD</button>
+    <button type="button" data-jump="partid-AUR"><span class="dv-dot" data-draw="dot" data-party="AUR"></span>AUR</button>
+  </nav>
+  <div class="dv-legend"><span><i class="dv-sw" style="background:var(--color-ok)"></i>pentru</span><span><i class="dv-sw" style="background:var(--color-bad)"></i>împotrivă</span><span><i class="dv-sw" style="background:var(--cds-chart-muted)"></i>abținere</span><span>· cifrele sunt voturile membrilor grupului</span></div>
+</section>
+
+<section class="dv-party" id="partid-PNL">
+  <div class="dv-party-h"><span class="dv-dot" data-draw="dot" data-party="PNL"></span><h2>PNL</h2></div>
+  <p class="dv-analysis">Tema cu cele mai multe voturi divergente: <b data-draw="cell" data-source="teme_top" data-field="tema" data-where="grup=PNL">—</b>, cu <span data-draw="cell" data-source="teme_top" data-field="divergente_tema" data-where="grup=PNL">—</span> din <span data-draw="cell" data-source="teme_top" data-field="divergente_total" data-where="grup=PNL">—</span> voturi în afara opțiunii dominante în proiectele din listă.</p>
+  <p class="dv-analysis">Fracturile liberale sunt în primul rând economice și apar ca abțineri masive pe măsuri cu beneficiari punctuali: programul de investiții și locuri de muncă pentru Hunedoara, Gorj, Dolj, Galați, Prahova și Mureș, inițiat de deputații PSD Intotero, Câciu și Toma; TVA redus pentru hrana albinelor; aprobarea unor ordonanțe fiscale. Interpretarea mea: tensiune între discursul de disciplină bugetară al partidului și proiecte cu miză electorală locală. A doua zonă sunt legile despre sport, unde aproape jumătate din grup a votat altfel decât opțiunea dominantă, la Cameră și din nou la Senat. Datele Senatului adaugă fracturi pe teme mai tehnice: legea vânătorii (inițiativa unor deputați PNL, pe care jumătate dintre senatorii liberali au vrut s-o respingă), procedura civilă și legea învățământului preuniversitar.</p>
+  <ul class="dv-list" data-draw="proiecte" data-party="PNL" id="lista-PNL"></ul>
+</section>
+
+<section class="dv-party" id="partid-USR">
+  <div class="dv-party-h"><span class="dv-dot" data-draw="dot" data-party="USR"></span><h2>USR</h2></div>
+  <p class="dv-analysis">Tema cu cele mai multe voturi divergente: <b data-draw="cell" data-source="teme_top" data-field="tema" data-where="grup=USR">—</b>, cu <span data-draw="cell" data-source="teme_top" data-field="divergente_tema" data-where="grup=USR">—</span> din <span data-draw="cell" data-source="teme_top" data-field="divergente_total" data-where="grup=USR">—</span> voturi în afara opțiunii dominante în proiectele din listă.</p>
+  <p class="dv-analysis">USR aproape că nu votează niciodată împotriva propriei majorități: se împarte între „pentru” și „abținere”. Legile comemorative (Centenarul PNȚ, Ziua Banatului Montan, Anul Ilie Năstase) produc cele mai multe abțineri, urmate de mediu: cota de urși a fost dublată cu un vot larg în plen, iar strategia de biodiversitate a fost votată de USR deși partidul a criticat amendamentele PSD, ca să nu blocheze un jalon PNRR. „Lift pentru viață” a trecut cu 273 de voturi pentru și 17 abțineri, potrivit presei; <span data-draw="cell" data-source="proiecte" data-field="abtineri" data-where="grup=USR&amp;cod=PL-x%20296%2F2026">—</span> dintre abțineri sunt ale deputaților USR.</p>
+  <ul class="dv-list" data-draw="proiecte" data-party="USR" id="lista-USR"></ul>
+</section>
+
+<section class="dv-party" id="partid-PSD">
+  <div class="dv-party-h"><span class="dv-dot" data-draw="dot" data-party="PSD"></span><h2>PSD</h2></div>
+  <p class="dv-analysis">Tema cu cele mai multe voturi divergente: <b data-draw="cell" data-source="teme_top" data-field="tema" data-where="grup=PSD">—</b>, cu <span data-draw="cell" data-source="teme_top" data-field="divergente_tema" data-where="grup=PSD">—</span> din <span data-draw="cell" data-source="teme_top" data-field="divergente_total" data-where="grup=PSD">—</span> voturi în afara opțiunii dominante în proiectele din listă.</p>
+  <p class="dv-analysis">PSD are cea mai mică rată de vot divergent dintre cele patru partide, dar câteva voturi l-au despărțit serios. Aproape toate fracturile mari sunt la Senat. Cea mai echilibrată e pe recepția lucrărilor și administrarea Palatului Parlamentului. Urmează Centenarul PNȚ și o inițiativă a senatorului Titus Corlățean și a unor deputați PSD pe legea pensiilor, la care 22 de senatori PSD au votat pentru respingere și 12 contra. Mai jos sunt plafonarea sporurilor bugetarilor, penalitățile pentru debitorii care nu execută hotărâri și propunerile altor partide: ziua de 10 Mai liberă (PNL) și alegerea europarlamentarilor (SOS RO). La Cameră, singurele fracturi sunt Ziua Sătmarului și „Legea Vexler” privind antisemitismul și discursul de ură, cu doar câteva voturi divergente.</p>
+  <ul class="dv-list" data-draw="proiecte" data-party="PSD" id="lista-PSD"></ul>
+</section>
+
+<section class="dv-party" id="partid-AUR">
+  <div class="dv-party-h"><span class="dv-dot" data-draw="dot" data-party="AUR"></span><h2>AUR</h2></div>
+  <p class="dv-analysis">Tema cu cele mai multe voturi divergente: <b data-draw="cell" data-source="teme_top" data-field="tema" data-where="grup=AUR">—</b>, cu <span data-draw="cell" data-source="teme_top" data-field="divergente_tema" data-where="grup=AUR">—</span> din <span data-draw="cell" data-source="teme_top" data-field="divergente_total" data-where="grup=AUR">—</span> voturi în afara opțiunii dominante în proiectele din listă.</p>
+  <p class="dv-analysis">Temele sunt dispersate: justiția și identitatea strâng cele mai multe voturi divergente, urmate de agricultură și mediu (un teren al SCDA Suceava transferat comunei Moara, ținerea câinilor în lanț) și de sănătate. Nouă din cele zece fracturi sunt la Senat. Cea mai mare ruptură e o ordonanță de sănătate din februarie 2025, la care grupul din Senat nu a avut majoritate. Pe identitate, propunerea privind „legitimitatea apărării intereselor naționale”, semnată de parlamentari SOS, PACE, POT, AUR și neafiliați și care ar fi abrogat legislația antiextremistă, a împărțit senatorii AUR între „pentru” și abținere. Restul sunt modificări ale Codului penal (ultraj judiciar, securitate cibernetică), legea CSM propusă de USR, Legea societăților și zile sau luni simbolice (Ziua Antreprenoriatului Feminin, „Luna Horticulturii”).</p>
+  <ul class="dv-list" data-draw="proiecte" data-party="AUR" id="lista-AUR"></ul>
+</section>
+
+<section class="dv-sec" id="apropieri">
+  <h2>Cât de aproape votează SOS RO, UPR și neafiliații de PNL, USR, PSD și AUR</h2>
+  <p class="dv-analysis">Pentru această secțiune am descărcat toate voturile nominale din Camera Deputaților și din ședințele comune (cdep.ro) și din plenul Senatului (senat.ro), ianuarie 2025 – noiembrie 2026, și am păstrat doar voturile disputate (cele în care minoritatea a depășit 2,5% din voturile exprimate). „Acordul” arată cât de des opțiunea unui bloc sau a unui parlamentar (pentru, contra, abținere) coincide cu opțiunea majoritară a unui partid mare la același vot. Fiecare parlamentar e analizat doar pentru perioada în care a fost în SOS RO, UPR (fost POT), PACE sau neafiliat.</p>
+
+  <div class="dv-findings" id="apr-concluzii">
+    <div class="dv-card"><h3>SOS RO votează ca AUR</h3><p class="dv-ctx">Majoritatea SOS RO a avut aceeași opțiune ca AUR la <b data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=SOS%20RO%7CAUR%7Ctoate" data-fmt="p1">—</b> din voturile disputate, față de <span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=SOS%20RO%7CPSD%7Ctoate" data-fmt="p1">—</span> cu PSD. Pe voturile finale diferența se reduce (<span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=SOS%20RO%7CAUR%7Cfinale" data-fmt="p1">—</span> cu AUR, <span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=SOS%20RO%7CPSD%7Cfinale" data-fmt="p1">—</span> cu PSD), dar AUR rămâne cel mai apropiat. Pe hartă se desprinde însă un sub-grup (Pascalini, Baș, Caragață, Ion, Oltenașu) care votează mai rar cu AUR și rar ca USR.</p></div>
+    <div class="dv-card"><h3>UPR are două aripi</h3><p class="dv-ctx">O parte a grupului (Gavrilă A., Gavrilă B., Popa C., Irimia, Kroncsiș, Cernit) votează cu AUR în circa patru din cinci voturi. Cealaltă (Grofu, Matei, Nicolae, Porumboiu, Răducea, Chiriță) stă la mijloc, aproape la fel de des cu USR cât cu AUR. Pe voturile finale, UPR ca bloc e practic la egalitate între AUR (<span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=UPR%7CAUR%7Cfinale" data-fmt="p1">—</span>) și PSD (<span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=UPR%7CPSD%7Cfinale" data-fmt="p1">—</span>).</p></div>
+    <div class="dv-card"><h3>Neafiliații nu sunt un bloc</h3><p class="dv-ctx">Foștii membri PSD sau PNL (Moiseev, Andrei C., Szőke, Băișanu, senatorii Dunca și Stoiciu), dar și Becali și Zakarias, votează ca PSD și PNL; foștii senatori USR (Păun, Spătaru, Ștefănache) rămân lângă USR. Senatorii Pintea, Vela, Robe, Aldea, Ghiță și Manea, împreună cu deputații Alecu, Coarnă și Ciubuc, votează cel mai des ca AUR, iar foștii UPR din Cameră (Pîclișan, Simu, Albu, Csillag) stau la mijloc. Cu voturile Senatului incluse, blocul înclină totuși spre AUR (<span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=Neafilia%C8%9Bi%7CAUR%7Ctoate" data-fmt="p1">—</span>, față de <span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=Neafilia%C8%9Bi%7CPSD%7Ctoate" data-fmt="p1">—</span> cu PSD; pe voturile finale <span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=Neafilia%C8%9Bi%7CAUR%7Cfinale" data-fmt="p1">—</span> cu AUR), iar <span data-draw="apr-cell" data-source="apr_sumar" data-field="aproape_AUR" data-where="bloc=Neafilia%C8%9Bi">—</span> din <span data-draw="apr-cell" data-source="apr_sumar" data-field="membri" data-where="bloc=Neafilia%C8%9Bi">—</span> neafiliați sunt, individual, cei mai apropiați de AUR.</p></div>
+    <div class="dv-card"><h3>Ce s-a schimbat în 2026</h3><p class="dv-ctx">În a doua jumătate a lui 2026, UPR și neafiliații votează tot mai des ca PSD, pe fondul votului mai frecvent separat al PSD față de PNL și USR. În ultimul trimestru, UPR a avut aceeași opțiune ca PSD la <span data-draw="apr-cell" data-source="apr_trimestre" data-field="acord_pct" data-where="cheie=UPR%7CPSD%7C2026-T4" data-fmt="p1">—</span> din voturi și ca AUR la <span data-draw="apr-cell" data-source="apr_trimestre" data-field="acord_pct" data-where="cheie=UPR%7CAUR%7C2026-T4" data-fmt="p1">—</span>, pe un eșantion mic de voturi. Grupul PACE din Senat rămâne cel mai constant aliat de vot al AUR: <span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=PACE%7CAUR%7Ctoate" data-fmt="p1">—</span> din voturile disputate și <span data-draw="apr-cell" data-source="apr_blocuri" data-field="acord_pct" data-where="cheie=PACE%7CAUR%7Cfinale" data-fmt="p1">—</span> din cele finale.</p></div>
+  </div>
+
+  <h3>Acordul blocurilor cu partidele mari</h3>
+  <div class="dv-apr-two">
+    <div class="dv-card"><p class="dv-muted">Toate voturile disputate</p><div class="dv-heat dv-heat-sm" data-draw="apr-bloc" data-set="toate" id="apr-bloc-toate" role="img" aria-label="Acordul blocurilor cu PNL, USR, PSD și AUR, toate voturile disputate"></div></div>
+    <div class="dv-card"><p class="dv-muted">Doar voturile finale pe legi</p><div class="dv-heat dv-heat-sm" data-draw="apr-bloc" data-set="finale" id="apr-bloc-finale" role="img" aria-label="Acordul blocurilor cu PNL, USR, PSD și AUR, doar voturile finale"></div></div>
+  </div>
+  <p class="dv-muted">Diferența dintre cele două tabele vine mai ales din voturile pe amendamente (inclusiv cele la buget din ședințele comune), unde opoziția votează compact împotriva coaliției. Pe voturile finale, multe legi trec cu voturi largi, deci toate acordurile cresc spre mijloc.</p>
+
+  <h3>Harta votului</h3>
+  <p class="dv-muted">Analiză în componente principale pe profilul de acord al fiecărui parlamentar cu cele patru partide (cât de des votează ca PNL, USR, PSD și AUR), deputați și senatori pe aceeași scală. Parlamentarii cu profiluri asemănătoare stau aproape. Axa orizontală (89% din variație) separă coaliția PSD–PNL–UDMR de AUR; axa verticală (8%) separă USR (jos) de aripa SOS RO–PACE (sus). Atinge un punct pentru detalii.</p>
+  <div class="dv-legend" data-draw="apr-legend"></div>
+  <div class="dv-chart" data-draw="apr-map" id="apr-harta" style="min-height:340px"></div>
+
+  <h3>Evoluția pe trimestre</h3>
+  <p class="dv-muted">Acordul majorității fiecărui bloc cu PNL, USR, PSD și AUR. Punctele goale marchează trimestre cu mai puțin de 60 de voturi disputate.</p>
+  <div class="dv-legend"><span><i class="dv-sw" data-draw="dot" data-party="PNL"></i>PNL</span><span><i class="dv-sw" data-draw="dot" data-party="USR"></i>USR</span><span><i class="dv-sw" data-draw="dot" data-party="PSD"></i>PSD</span><span><i class="dv-sw" data-draw="dot" data-party="AUR"></i>AUR</span></div>
+  <div class="dv-apr-three">
+    <div><p class="dv-ctx"><b>SOS RO</b></p><div class="dv-chart" data-draw="apr-trim" data-bloc="SOS RO" id="apr-trim-sos" style="min-height:220px"></div></div>
+    <div><p class="dv-ctx"><b>UPR</b></p><div class="dv-chart" data-draw="apr-trim" data-bloc="UPR" id="apr-trim-upr" style="min-height:220px"></div></div>
+    <div><p class="dv-ctx"><b>Neafiliați</b></p><div class="dv-chart" data-draw="apr-trim" data-bloc="Neafiliați" id="apr-trim-neaf" style="min-height:220px"></div></div>
+  </div>
+
+  <h3>Fiecare parlamentar</h3>
+  <p class="dv-muted">Acordul cu majoritatea fiecărui partid mare în perioada petrecută în SOS RO, UPR, PACE sau ca neafiliat. Marja = diferența în puncte procentuale față de al doilea partid. Ultima coloană repetă calculul doar pe voturile finale, pentru cei cu cel puțin 50 de voturi finale.</p>
+  <div class="dv-tablewrap">
+    <table id="tabel-apropieri">
+      <thead><tr><th>Parlamentar</th><th>Cameră</th><th>Bloc</th><th>Grup la ultimul vot</th><th class="n">PNL</th><th class="n">USR</th><th class="n">PSD</th><th class="n">AUR</th><th>Cel mai apropiat</th><th class="n">Marjă (pp)</th><th>Cel mai apropiat (finale)</th></tr></thead>
+      <tbody data-draw="apr-tabel"></tbody>
+    </table>
+  </div>
+
+  <details class="dv-card" id="apr-metoda">
+    <summary>Cum am calculat apropierile</summary>
+    <div class="dv-notes">
+      <p>Surse: listele nominale de vot de pe cdep.ro (format XML), toate ședințele Camerei Deputaților și ședințele comune cu Senatul (1.334 de voturi disputate), și listele nominale din plenul Senatului de pe senat.ro (1.367 de voturi electronice, din care 1.154 disputate). În total, 2.488 de voturi disputate. Au fost excluse voturile-test, verificările de prezență și voturile aproape unanime (minoritatea sub 2,5% din voturile exprimate), ca în metodele standard de tip NOMINATE.</p>
+      <p>Poziția unui partid la un vot este opțiunea majorității relative a membrilor săi prezenți (pentru, contra sau abținere); egalitățile nu se numără. Grupul unui parlamentar este cel consemnat pe lista nominală a fiecărui vot, deci cineva trecut din SOS RO în neafiliați este măsurat separat pe fiecare perioadă. POT a fost tratat ca UPR, iar „PSD (afiliat)” ca PSD; la Senat, PIR a fost tratat ca PACE. Senatorii au fost potriviți între cele două surse după nume, iar grupul lor final e cel de la ultimul vot din Senat.</p>
+      <p>Harta este o analiză în componente principale pe profilul de acord al fiecărui parlamentar cu cel puțin 150 de voturi (patru procente: acordul cu majoritatea PNL, USR, PSD și AUR, pe toate voturile sale din Cameră, ședințe comune și Senat). Am renunțat la scalarea pe matricea de dezacord dintre perechi, pentru că deputații și senatorii au prea puține voturi comune; profilul de acord îi pune pe aceeași scală. Prima componentă explică 89,4% din variație, a doua 8,4%.</p>
+      <p>Limite: Camera și Senatul votează pe agende diferite, deci acordul unui deputat și al unui senator nu sunt calculate pe aceleași voturi. Voturile din trimestrele cu buget (începutul lui 2025 și 2026) cântăresc mult în totaluri, de aceea tabelul pe voturi finale e afișat separat. Acordul măsoară coincidența votului, nu intenția politică.</p>
+    </div>
+  </details>
+</section>
+
+<section class="dv-sec" id="scoruri">
+  <h2>Cei mai PSD-iști liberali, cei mai AUR-iști social-democrați: scorul de apropiere</h2>
+  <p class="dv-analysis">Pentru fiecare parlamentar PNL, USR, PSD și AUR am păstrat doar <b>voturile de departajare</b>: voturile la care propriul partid și un alt partid mare au avut opțiuni majoritare diferite. Scorul spre partidul X este ponderea acestor voturi în care parlamentarul a votat ca X și nu ca propriul partid. Pentru că unii au puține astfel de voturi, scorul e corectat cu un model beta-binomial (empiric bayesian): un parlamentar cu 2 voturi „rebele” din 5 nu urcă în top peste unul cu 20 din 300, ci este tras spre media partidului proporțional cu cât de puține date are. Clasamentele includ doar parlamentarii cu cel puțin 20 de voturi de departajare.</p>
+
+  <h3>Cât de des trec membrii unui partid de partea altuia, în medie</h3>
+  <div class="dv-card"><div class="dv-heat dv-heat-5" data-draw="scor-medii" id="scor-medii" role="img" aria-label="Rata medie de vot ca alt partid, pe voturile de departajare"></div></div>
+  <p class="dv-muted">Rândul = partidul parlamentarului; coloana = partidul cu care votează când cele două partide se despart. Disciplina e mare peste tot, deci scorurile sunt mici în valoare absolută; contează pozițiile relative din interiorul fiecărui partid.</p>
+
+  <div class="dv-findings" id="scor-concluzii">
+    <div class="dv-card"><h3>PNL: aceiași rebeli, în toate direcțiile</h3><p class="dv-ctx">Când PNL și PSD votează diferit, un liberal votează ca PSD în medie în <span data-draw="apr-cell" data-source="scor_prior" data-field="medie_pct" data-where="cheie=PNL%7CPSD" data-fmt="p1">—</span> din cazuri, cea mai mare „scurgere” dintre toate perechile. Cea mai PSD-istă liberală e, la distanță, senatoarea Monica Anisie (28 din 93 de voturi de departajare), urmată de deputații Scarlat, Mititelu, Popa Alexandru și Andrei Alexandru-Ioan. Sorin Câmpeanu e pe locul 8 din 72, cu 12 din 62 (scor corectat 16,8%), practic la egalitate cu Buican și Pandea. Mai multe nume (Andrei Alexandru-Ioan, Popa Alexandru, Scarlat, Roșca) apar în două sau trei clasamente: e mai degrabă un profil de disident general decât o atracție spre un anumit partid. Senatorii Fodoca și Borțun, din clasamentele spre AUR și USR, au votat mai mult în PACE decât ca liberali, deci scorul lor ca liberali are o bază mică. PNL și PSD se despart rar, așa că tot clasamentul PNL→PSD se sprijină pe relativ puține voturi.</p></div>
+    <div class="dv-card"><h3>PSD: scorul a anticipat plecările</h3><p class="dv-ctx">Cel mai AUR-ist social-democrat e, la distanță, Victor Ponta, urmat de Dorin Popa, Ștefan Băișanu, Adrian Solomon și Alexandrin Moiseev. Patru dintre ei au părăsit apoi grupul PSD: Ponta și Popa spre UPR, Băișanu spre neafiliați, Moiseev spre PNL. La fel, cea mai PNL-istă social-democrată, Ecaterina Szőke, a devenit ulterior neafiliată. Votul de departajare semnalează desprinderea înainte ca ea să devină oficială.</p></div>
+    <div class="dv-card"><h3>USR: aripa „de coaliție”</h3><p class="dv-ctx">Emanuel Ungureanu, Claudiu Năsui și Oana Țoiu sunt cei mai apropiați de PNL și PSD când USR votează altfel decât partenerii de coaliție. Năsui și Iulian Bulai sunt și cei mai apropiați de AUR, deci și aici disidența e parțial generală.</p></div>
+    <div class="dv-card"><h3>AUR: cel mai compact</h3><p class="dv-ctx">Membrii AUR votează ca PNL sau PSD împotriva propriului partid în medie în circa <span data-draw="apr-cell" data-source="scor_prior" data-field="medie_pct" data-where="cheie=AUR%7CPNL" data-fmt="p1">—</span> din voturile de departajare. Excepțiile vizibile sunt doi senatori, Corneliu Negru și Vasilică Potecă, care trec de partea PNL sau PSD de câteva ori mai des decât media grupului; urmează deputata Diana Enache. Clasamentele AUR→PNL și AUR→PSD sunt aproape identice, pentru că PNL și PSD votează aproape mereu la fel atunci când se despart de AUR.</p></div>
+  </div>
+
+  <h3>Clasamentele</h3>
+  <p class="dv-muted">Primii 5 din fiecare partid, după scorul corectat. Sub bară: de câte ori a votat ca celălalt partid, din câte voturi de departajare. (S) = senator.</p>
+  <div class="dv-scor-grid">
+    <div class="dv-card" id="scor-card-PNL">
+      <div class="dv-kpi-top"><span class="dv-dot" data-draw="dot" data-party="PNL"></span>PNL</div>
+      <h4><span class="dv-dot" data-draw="dot" data-party="USR"></span>Cei mai USR-iști din PNL</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="PNL" data-catre="USR" id="top-PNL-USR"></ol>
+      <h4><span class="dv-dot" data-draw="dot" data-party="PSD"></span>Cei mai PSD-iști din PNL</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="PNL" data-catre="PSD" id="top-PNL-PSD"></ol>
+      <h4><span class="dv-dot" data-draw="dot" data-party="AUR"></span>Cei mai AUR-iști din PNL</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="PNL" data-catre="AUR" id="top-PNL-AUR"></ol>
+    </div>
+    <div class="dv-card" id="scor-card-PSD">
+      <div class="dv-kpi-top"><span class="dv-dot" data-draw="dot" data-party="PSD"></span>PSD</div>
+      <h4><span class="dv-dot" data-draw="dot" data-party="PNL"></span>Cei mai PNL-iști din PSD</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="PSD" data-catre="PNL" id="top-PSD-PNL"></ol>
+      <h4><span class="dv-dot" data-draw="dot" data-party="USR"></span>Cei mai USR-iști din PSD</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="PSD" data-catre="USR" id="top-PSD-USR"></ol>
+      <h4><span class="dv-dot" data-draw="dot" data-party="AUR"></span>Cei mai AUR-iști din PSD</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="PSD" data-catre="AUR" id="top-PSD-AUR"></ol>
+    </div>
+    <div class="dv-card" id="scor-card-USR">
+      <div class="dv-kpi-top"><span class="dv-dot" data-draw="dot" data-party="USR"></span>USR</div>
+      <h4><span class="dv-dot" data-draw="dot" data-party="PNL"></span>Cei mai PNL-iști din USR</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="USR" data-catre="PNL" id="top-USR-PNL"></ol>
+      <h4><span class="dv-dot" data-draw="dot" data-party="PSD"></span>Cei mai PSD-iști din USR</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="USR" data-catre="PSD" id="top-USR-PSD"></ol>
+      <h4><span class="dv-dot" data-draw="dot" data-party="AUR"></span>Cei mai AUR-iști din USR</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="USR" data-catre="AUR" id="top-USR-AUR"></ol>
+    </div>
+    <div class="dv-card" id="scor-card-AUR">
+      <div class="dv-kpi-top"><span class="dv-dot" data-draw="dot" data-party="AUR"></span>AUR</div>
+      <h4><span class="dv-dot" data-draw="dot" data-party="PNL"></span>Cei mai PNL-iști din AUR</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="AUR" data-catre="PNL" id="top-AUR-PNL"></ol>
+      <h4><span class="dv-dot" data-draw="dot" data-party="USR"></span>Cei mai USR-iști din AUR</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="AUR" data-catre="USR" id="top-AUR-USR"></ol>
+      <h4><span class="dv-dot" data-draw="dot" data-party="PSD"></span>Cei mai PSD-iști din AUR</h4>
+      <ol class="dv-scor-list" data-draw="scor-top" data-party="AUR" data-catre="PSD" id="top-AUR-PSD"></ol>
+    </div>
+  </div>
+
+  <h3>Toți parlamentarii unui partid</h3>
+  <p class="dv-muted">Loialitate = ponderea voturilor în care parlamentarul a votat ca majoritatea propriului partid. Coloanele de partid arată scorul corectat spre fiecare dintre celelalte trei. Ordonat după cel mai mare scor.</p>
+  <select class="dv-select" id="scor-partid" aria-label="Partidul">
+    <option value="PNL" selected>PNL</option>
+    <option value="PSD">PSD</option>
+    <option value="USR">USR</option>
+    <option value="AUR">AUR</option>
+  </select>
+  <div class="dv-tablewrap">
+    <table id="tabel-scoruri">
+      <thead><tr><th>Parlamentar</th><th>Cameră</th><th class="n">Voturi</th><th class="n">Loialitate</th><th class="n">Spre PNL</th><th class="n">Spre USR</th><th class="n">Spre PSD</th><th class="n">Spre AUR</th></tr></thead>
+      <tbody data-draw="scor-tabel"></tbody>
+    </table>
+  </div>
+
+  <details class="dv-card" id="scor-metoda">
+    <summary>Cum se calculează scorul</summary>
+    <div class="dv-notes">
+      <p>Datele sunt aceleași voturi nominale disputate folosite în secțiunea precedentă: Camera și ședințele comune (cdep.ro), plenul Senatului (senat.ro). Fiecare parlamentar e atribuit partidului mare în care a votat cel mai mult și e analizat doar pe voturile date ca membru al acelui grup (cel puțin 100).</p>
+      <p>Un vot de departajare între partidul propriu A și partidul X este un vot la care opțiunile majoritare ale lui A și X diferă. Pentru parlamentarul i: k = de câte ori a votat ca X, n = câte astfel de voturi a exprimat. Scorul brut este k/n.</p>
+      <p>Corecția: pentru fiecare pereche A→X se estimează o distribuție beta a ratelor individuale prin metoda momentelor, scăzând din varianța observată componenta binomială de eșantionare. Scorul afișat este media a posteriori (k + α) / (n + α + β). Parametrii α și β sunt în fișierul data/scor_prior.csv.</p>
+      <p>Limite: o abținere când partidul votează „pentru” și celălalt „contra” nu se numără ca vot pentru niciuna dintre părți. Deputații și senatorii sunt măsurați pe agende de vot diferite, deci scorurile lor nu provin din aceleași voturi. Scorul descrie comportamentul de vot, nu afilierea sau intențiile cuiva.</p>
+    </div>
+  </details>
+</section>
+
+<section class="dv-sec" id="disidenti">
+  <h2>Cei mai frecvenți disidenți din cele patru partide</h2>
+  <p class="dv-muted">Primii 5 din fiecare grup după ponderea voturilor diferite, dintre parlamentarii cu cel puțin 300 de voturi comparabile.</p>
+  <div class="dv-tablewrap">
+    <table id="tabel-disidenti">
+      <thead><tr><th>Grup</th><th>Parlamentar</th><th>Cameră</th><th>Circumscripție</th><th class="n">Comparabile</th><th class="n">Diferite</th><th class="n">Pondere</th></tr></thead>
+      <tbody data-draw="disidenti"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="dv-sec" id="bihor">
+  <h2>Parlamentarii de Bihor</h2>
+  <div class="dv-tablewrap">
+    <table id="tabel-bihor">
+      <thead><tr><th>Parlamentar</th><th>Cameră</th><th>Grup</th><th class="n">Voturi exprimate</th><th class="n">Comparabile</th><th class="n">Diferite</th><th class="n">Pondere</th><th class="n">Nu a votat</th></tr></thead>
+      <tbody data-draw="bihor"></tbody>
+    </table>
+  </div>
+</section>
+
+<details class="dv-card" id="metodologie">
+  <summary>Metodologie, clasificarea tematică și limite</summary>
+  <div class="dv-notes">
+    <p>Toate cifrele din această pagină provin din listele nominale de vot descărcate direct de pe cdep.ro și senat.ro. O versiune anterioară folosea raportul Transparenta.eu, care acoperea incomplet plenul Senatului și includea între „voturile finale” și voturi pe amendamente sau pe ordinea de zi; ambele probleme sunt corectate aici.</p>
+    <p>Încadrarea tematică a celor 41 de proiecte (44 de intrări, unele proiecte au divizat două partide) și contextul fiecăruia sunt ale mele, pe baza titlului oficial și a articolelor de presă găsite (link la fiecare proiect). Unde n-am găsit acoperire de presă relevantă, cardul o spune.</p>
+    <p>Analiza tematică acoperă doar proiectele cele mai divizante ale fiecărui grup (primele 10 plus egalitățile), nu toate voturile. Numărul de voturi divergente depinde de mărimea grupului, deci comparați tiparul temelor în interiorul fiecărui partid, nu cifrele brute între partide.</p>
+    <p>„Pentru” și „împotrivă” se referă la obiectul votului. La Senat, multe voturi decisive sunt pe raportul de respingere, unde „pentru” înseamnă pentru respingerea legii; cazurile sunt semnalate în dreptul fiecărui proiect. Măsura fracturii (cât de împărțit e grupul) nu depinde de direcție.</p>
+    <div class="dv-tablewrap">
+      <table id="tabel-metodologie">
+        <thead><tr><th>Element</th><th>Descriere</th></tr></thead>
+        <tbody data-draw="metodologie"></tbody>
+      </table>
+    </div>
+  </div>
+</details>
+
+</div>
+<footer class="dv-foot">
+  <p>Date: <a href="https://www.cdep.ro/ords/steno/evot2015.data">cdep.ro – voturi electronice</a> și <a href="https://www.senat.ro/Voturiplen.aspx">senat.ro – voturi plen</a>, 1 ianuarie 2025 – 25 noiembrie 2026. Fișierele de date sunt în folderul <a href="data/">data/</a>. Analiză realizată cu Claude (Anthropic), decembrie 2026.</p>
+</footer>
+<script src="js/dash-shim.js"></script>
+<script src="js/calcule.js"></script>
+<script src="js/desene.js"></script>
+<script src="js/apropieri.js"></script>
+<script src="js/scoruri.js"></script>
+</body>
+</html>
