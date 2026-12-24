@@ -1,0 +1,4 @@
+algoritm,comunitati,izolati,modularitate,iesiti,iesiti_deputati,iesiti_senatori
+Louvain,5,1,0.449,8,5,3
+Greedy modularity,3,1,0.412,4,2,2
+Label propagation,5,1,0.425,8,5,3

@@ -1,0 +1,465 @@
+id,parlamentar,partid,camera,propuneri,prim_semnatar,vecini,centralitate_grad,strength,eigenvector,betweenness,kcore,com_louvain,eticheta_louvain,iese_louvain,com_partid_louvain,eticheta_partid_louvain,com_greedy,eticheta_greedy,iese_greedy,com_partid_greedy,eticheta_partid_greedy,com_lp,eticheta_lp,iese_lp,com_partid_lp,eticheta_partid_lp,closeness
+0,Abrudean Mircea,PNL,Senator,58,46,356,0.7689,1974,0.002,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.5799
+1,Adomnicăi Mirela-Elena,PSD,Deputat,67,23,437,0.9438,4207,0.00901,5e-05,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.8666
+2,Albu Dumitriţa,Neafiliați,Deputat,63,45,373,0.8056,2304,0.00963,5e-06,285,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,9.6041
+3,Aldea Valentina-Mariana,POT/UPR,Senator,40,13,342,0.7387,1145,0.00372,0.000449,275,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.4576
+4,Alecsandru Marius-Nicolae,USR,Deputat,164,67,421,0.9093,5777,0.00578,0.077746,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.8949
+5,Alecu Robert,Neafiliați,Deputat,36,24,230,0.4968,1076,0.00803,0.0,218,C4,SOS RO + POT/UPR + Neafiliați,—,,,C2,AUR,—,,,C1,AUR + SOS RO + POT/UPR,—,,,6.3418
+6,Alexandru Victoria-Violeta,USR,Senator,34,20,359,0.7754,1456,0.00153,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,7.4822
+7,Amet Varol,Minorități,Deputat,45,9,442,0.9546,2218,0.00553,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.8226
+8,Andrei Alexandru-Ioan,PNL,Deputat,55,23,388,0.838,2199,0.00251,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.1153
+9,Andrei Cosmin,PSD,Deputat,34,5,399,0.8618,1853,0.00436,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.2371
+10,Andronache Gabriel,PNL,Deputat,110,19,406,0.8769,3628,0.00396,0.002562,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.483
+11,Andruşcă Lucian-Nicolae,PSD,Deputat,73,20,450,0.9719,3096,0.01046,0.00038,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.5495
+12,Anghel Răzvan-Paul,USR,Senator,140,56,391,0.8445,4783,0.00389,0.000159,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.1492
+13,Anisie Monica-Cristina,PNL,Senator,74,36,438,0.946,3288,0.00538,0.002403,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Da,C3,PNL,10.2058
+14,Antal István-Loránt,UDMR,Senator,48,30,379,0.8186,1882,0.00231,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,8.7198
+15,Atanasiu Corina,USR,Deputat,140,21,396,0.8553,4865,0.00431,1.9e-05,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.1746
+16,Avrămescu Ştefăniţă-Alin,AUR,Deputat,62,31,388,0.838,4209,0.0522,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.0378
+17,Baciu Romică-Andrei,PNL,Deputat,42,4,373,0.8056,1896,0.0024,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.519
+18,Badea Mihai-Alexandru,USR,Deputat,16,1,244,0.527,714,0.00087,0.0,238,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,5.8415
+19,Badea Nelu-Valentin,AUR,Deputat,130,34,285,0.6156,7907,0.1042,0.0,257,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.3371
+20,Badiu Georgel,AUR,Deputat,108,28,390,0.8423,5618,0.0714,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.727
+21,Băişanu Ştefan-Alexandru,PSD,Deputat,49,5,424,0.9158,2585,0.00935,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.2769
+22,Balan Ioan,PNL,Deputat,20,0,202,0.4363,873,0.00062,0.0,202,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,6.8884
+23,Bara Nicolae-Adrian,PSD,Deputat,56,8,400,0.8639,3256,0.00534,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.8988
+24,Barbu Florin-Ionuţ,PSD,Deputat,18,3,395,0.8531,1425,0.00327,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,7.0619
+25,Barcari Dorina,AUR,Senator,126,54,308,0.6652,7935,0.10471,0.0,261,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.3206
+26,Barstan Tiberiu-Claudiu,AUR,Deputat,118,4,423,0.9136,7244,0.09046,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.1931
+27,Baş Ana-Marcela,SOS RO,Deputat,66,7,351,0.7581,2192,0.01038,0.00432,275,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.828
+28,Becali George,Neafiliați,Deputat,5,5,0,0.0,0,0.0,0.0,0,C6,Becali George (izolat),—,,,C4,Becali George (izolat),—,,,C6,Becali George (izolat),—,,,0.0
+29,Bejinariu Eugen,PSD,Deputat,53,4,425,0.9179,3274,0.00649,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.7512
+30,Bem Cristian,SOS RO,Senator,32,6,384,0.8294,1179,0.00313,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.5379
+31,Bende Sándor,UDMR,Deputat,89,4,412,0.8898,3597,0.00451,0.027493,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,11.5162
+32,Berescu Monica-Elena,USR,Deputat,86,1,391,0.8445,3421,0.00373,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.6154
+33,Bică Andra,PSD,Senator,53,19,405,0.8747,2839,0.00395,9e-06,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.9316
+34,Biro Daniel-Răzvan,AUR,Deputat,130,1,330,0.7127,8008,0.10504,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.3864
+35,Biró Rozália-Ibolya,UDMR,Deputat,69,5,397,0.8575,2571,0.00362,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.753
+36,Blaga Daniel-Codruţ,USR,Deputat,151,6,415,0.8963,5757,0.00557,0.004025,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.5204
+37,Blaga Vasile,PNL,Senator,35,2,330,0.7127,1537,0.00115,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,7.6246
+38,Bochileanu George-Cătălin,USR,Senator,91,6,241,0.5205,2992,0.00171,0.0,234,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.53
+39,Bode Lucian-Nicolae,PNL,Deputat,47,10,365,0.7883,2023,0.00204,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.9944
+40,Bodea Marius,USR,Senator,91,1,372,0.8035,3222,0.00259,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.5885
+41,Bogdan Ionel-Ovidiu,PNL,Deputat,78,0,388,0.838,2912,0.00301,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.9808
+42,Bogdănel Lucian-Gabriel,PSD,Deputat,39,1,431,0.9309,2950,0.00629,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.9653
+43,Bolojan Ilie,PNL,Senator,3,1,90,0.1944,121,6e-05,0.0,90,C5,USR,Da,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Da,C3,PNL,2.3136
+44,Bordian Alexandru,AUR,Deputat,149,0,411,0.8877,9209,0.11714,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5499
+45,Borş George-Mădălin,PSD,Deputat,77,0,436,0.9417,4576,0.00768,0.018555,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.7417
+46,Borțun Ștefan,Neafiliați,Senator,38,2,395,0.8531,1451,0.00411,3.7e-05,286,C4,SOS RO + POT/UPR + Neafiliați,—,,,C1,PSD + PNL + USR,—,,,C1,AUR + SOS RO + POT/UPR,—,,,7.3402
+47,Boşutar Tiberiu-Nicolae,AUR,Deputat,156,0,430,0.9287,9865,0.12387,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5637
+48,Bota Gheorghe-Ioan,PNL,Senator,49,5,361,0.7797,1881,0.002,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.0367
+49,Botez Mihai-Cătălin,USR,Deputat,125,4,403,0.8704,4748,0.00555,0.001781,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.1764
+50,Bouda Ştefan,Minorități,Deputat,67,2,455,0.9827,3306,0.00808,0.020864,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.4955
+51,Bruynseels Ramona-Ioana,AUR,Deputat,120,8,433,0.9352,6982,0.08161,0.0013,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.9996
+52,Bucur Ariana-Oana,PSD,Deputat,93,5,451,0.9741,5278,0.01099,0.023741,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,13.4086
+53,Bucura-Oprescu Simona,PSD,Deputat,30,0,385,0.8315,2224,0.00362,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.1283
+54,Budacă Vasile,PSD,Deputat,35,0,418,0.9028,2549,0.00508,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.5021
+55,Budăi Marius-Constantin,PSD,Deputat,52,4,445,0.9611,3275,0.00789,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.8315
+56,Buican Cristian,PNL,Deputat,11,0,217,0.4687,610,0.00049,0.0,214,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,5.3872
+57,Bulai Iulian,USR,Deputat,41,0,355,0.7667,1940,0.00227,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,8.1192
+58,Bulearcă Marius-Felix,USR,Deputat,107,0,394,0.851,3950,0.0041,1.9e-05,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.9096
+59,Burduja Sebastian-Ioan,PNL,Deputat,78,5,396,0.8553,2972,0.00382,8.4e-05,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.1119
+60,Butură Cristina-Irina,AUR,Deputat,147,0,408,0.8812,9202,0.11735,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5098
+61,Buzatu Oana-Constantina,PSD,Senator,35,3,385,0.8315,2310,0.0032,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.9551
+62,Buzoianu Diana-Anda,USR,Deputat,41,2,258,0.5572,1378,0.00095,0.0,249,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,7.9359
+63,Câciu Adrian,PSD,Deputat,63,1,436,0.9417,4174,0.00903,0.000134,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.71
+64,Cadar Răzvan-Olimpiu,PNL,Deputat,87,3,443,0.9568,3504,0.00691,0.00101,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.477
+65,Caragaţă Florin,SOS RO,Deputat,58,1,238,0.514,1819,0.00844,0.0,222,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.9516
+66,Carp Ionel,Neafiliați,Senator,45,5,364,0.7862,2126,0.00445,0.0,286,C1,PSD + UDMR + Minorități,—,,,C1,PSD + PNL + USR,—,,,C2,PSD + Minorități,—,,,10.2191
+67,Cașcaval Dan,PSD,Senator,44,1,360,0.7775,2216,0.00349,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.2531
+68,Catana Claudiu-Daniel,PSD,Senator,41,3,385,0.8315,2242,0.00367,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.1457
+69,Cazanciuc Robert-Marius,PSD,Senator,27,7,337,0.7279,1392,0.00227,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.3361
+70,Cernic Sebastian,USR,Senator,98,5,377,0.8143,3676,0.00315,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.5173
+71,Cernit Maria,POT/UPR,Deputat,42,9,204,0.4406,1046,0.00564,0.000477,197,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.1185
+72,Cerva Nadia-Cosmina,SOS RO,Senator,39,5,403,0.8704,1520,0.00589,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.462
+73,Chelaru Mircia,AUR,Senator,82,17,334,0.7214,5036,0.06521,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.4959
+74,Chertif Costache,AUR,Senator,124,6,301,0.6501,7752,0.10371,0.0,261,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.2841
+75,Chilat Crina-Fiorela,PSD,Deputat,89,0,448,0.9676,5295,0.0122,0.003168,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.5728
+76,Chirilă Virgil Alin,PSD,Deputat,92,2,445,0.9611,5087,0.01021,0.006107,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.9239
+77,Chiriţă Răzvan-Mirel,POT/UPR,Deputat,67,1,390,0.8423,2526,0.01383,0.005792,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.1547
+78,Cibu Deaconu Ruxandra,USR,Senator,119,4,409,0.8834,4278,0.00403,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.8835
+79,Cîmpan Cristian-Emanuel,POT/UPR,Deputat,80,13,430,0.9287,3054,0.01194,0.01093,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.5948
+80,Cîmpean Ovidiu-Vasile,PNL,Deputat,68,0,378,0.8164,2686,0.00289,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.7708
+81,Cîmpeanu Sorin-Mihai,PNL,Senator,23,1,333,0.7192,1111,0.00151,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,6.2725
+82,Cîmpianu Andreea-Petronela,SOS RO,Deputat,45,5,336,0.7257,1607,0.00639,0.0,275,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.067
+83,Ciobanu Adrian-Virgil,PNL,Deputat,75,1,407,0.879,2987,0.0039,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.7334
+84,Ciobotaru Dragoş-Fănică,PNL,Deputat,97,0,419,0.905,3955,0.00468,0.004871,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.5402
+85,Ciocan Doiniţa,PSD,Deputat,79,0,449,0.9698,4893,0.0109,0.002707,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.4611
+86,Ciornei Daniel-Cătălin,AUR,Deputat,163,1,414,0.8942,9976,0.12279,1.9e-05,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5902
+87,Ciortea Răzvan-Iulian,PSD,Deputat,32,0,414,0.8942,2334,0.00492,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.43
+88,Cîrligea Florin-Eugen,AUR,Deputat,23,0,329,0.7106,1191,0.00937,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,6.0657
+89,Cîrligeanu Ariadna-Elena,AUR,Deputat,112,0,407,0.879,7113,0.09039,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.1639
+90,Ciubuc Ciprian,Neafiliați,Deputat,33,8,377,0.8143,1757,0.00882,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,8.4003
+91,Ciucă Liviu-Bogdan,PSD,Deputat,71,0,441,0.9525,4253,0.01032,0.000276,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.894
+92,Ciunt Ionel,PSD,Deputat,111,16,448,0.9676,4915,0.01202,0.000799,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.3399
+93,Ciuperceanu Ionuț-Ciprian,PSD,Senator,39,0,386,0.8337,2157,0.0035,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.0132
+94,Coarnă Dumitru,Neafiliați,Deputat,48,10,379,0.8186,2242,0.01268,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,8.4943
+95,Cojocaru Petru-Bogdan,PSD,Deputat,49,0,425,0.9179,3214,0.00665,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.8178
+96,Coleşa Ilie-Alin,AUR,Deputat,164,0,435,0.9395,9970,0.11635,0.128182,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,12.1145
+97,Coliban Allen,USR,Deputat,104,0,402,0.8683,3787,0.00436,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.7842
+98,Coman Dragoş-Florin,AUR,Deputat,109,0,388,0.838,7255,0.0944,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.1548
+99,Constantinescu Andra-Claudia,AUR,Deputat,145,1,332,0.7171,8206,0.09813,0.042935,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5247
+100,Constantinescu Rodica,AUR,Senator,168,7,288,0.622,9969,0.13651,4.7e-05,257,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7101
+101,Constantinescu Sergiu-Mircea,PSD,Deputat,93,2,444,0.959,5460,0.01034,0.022723,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,13.4403
+102,Corcheş Codruţa-Maria,POT/UPR,Deputat,51,4,333,0.7192,1422,0.00586,0.0,275,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.1433
+103,Corendea Cosmin-Ioan,AUR,Deputat,71,0,334,0.7214,4944,0.06208,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.4916
+104,Corlăţean Titus,PSD,Senator,27,1,349,0.7538,1381,0.00289,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.1714
+105,Coșa Silviu-Iulian,PNL,Senator,50,4,383,0.8272,1995,0.00291,0.000187,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.4071
+106,Cotea Aurora-Adela,PSD,Deputat,57,0,411,0.8877,3440,0.00604,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.015
+107,Coteț Mihai,PNL,Senator,74,4,345,0.7451,2703,0.00258,0.005875,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.9682
+108,Cotinescu Ilie-Aurelian,PNL,Deputat,63,1,374,0.8078,2380,0.00261,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.6358
+109,Cotîrleţ Paul-Claudiu,PSD,Deputat,48,0,427,0.9222,3174,0.00753,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.5741
+110,Cozma Adrian-Felician,PNL,Deputat,69,1,357,0.7711,2310,0.00243,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.3872
+111,Cristian Brian,USR,Deputat,133,1,404,0.8726,4986,0.00543,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.1325
+112,Crîstici Ognean,Minorități,Deputat,30,1,400,0.8639,1754,0.00288,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.1989
+113,Cruşoveanu Marian,PNL,Deputat,93,0,391,0.8445,3788,0.00412,0.002828,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,11.1251
+114,Császár Károly Zsolt,UDMR,Senator,64,15,409,0.8834,2663,0.003,4.7e-05,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.5899
+115,Cseke Attila-Zoltan,UDMR,Senator,18,7,176,0.3801,458,0.00036,0.0,176,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,5.1664
+116,Csép Éva-Andrea,UDMR,Deputat,85,0,417,0.9006,3462,0.00445,0.007658,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.8674
+117,Csillag Andrei,Neafiliați,Deputat,60,6,339,0.7322,2252,0.01327,2.3e-05,275,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,9.4987
+118,Csoma Botond,UDMR,Deputat,69,0,388,0.838,2575,0.00254,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.8898
+119,Culeafă Mihai,PNL,Deputat,17,1,275,0.594,822,0.00049,0.0,264,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,6.0091
+120,Cușnir Rodica,SOS RO,Senator,46,5,400,0.8639,1695,0.00543,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.1357
+121,Darău Ambrozie-Irineu,USR,Senator,67,5,370,0.7991,2384,0.00212,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,8.5928
+122,Dascălu Cristina-Emanuela,AUR,Deputat,179,0,434,0.9374,10741,0.12726,0.022351,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7692
+123,Dimitriu Alexandru-Paul,USR,Deputat,161,0,379,0.8186,5373,0.00469,0.00213,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.3062
+124,Dîrlău Andrei-Emil,AUR,Senator,143,1,285,0.6156,8781,0.11901,0.0,255,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.538
+125,Doboş Elena,AUR,Deputat,136,0,405,0.8747,8712,0.11099,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.3784
+126,Dobra Elena-Adelina,USR,Senator,97,2,382,0.8251,3651,0.00319,0.000486,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.6742
+127,Dobre Ciprian Minodor,PNL,Deputat,63,0,389,0.8402,2380,0.00292,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.4397
+128,Dogariu Eugen,PSD,Senator,30,0,389,0.8402,2047,0.00296,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.034
+129,Dolineaschi Andrei,PSD,Deputat,50,0,419,0.905,3394,0.00715,3e-06,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.1349
+130,Drăgoescu Cezar-Mihail,USR,Deputat,121,0,423,0.9136,4740,0.00567,2.8e-05,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.0095
+131,Drinceanu Vlad-Florentin,PSD,Deputat,72,2,432,0.933,4332,0.00823,8.9e-05,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.9601
+132,Drulă Cătălin,USR,Deputat,10,1,60,0.1296,338,0.00017,0.0,60,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,4.872
+133,Dumitrescu Cristina-Gabriella,AUR,Senator,115,0,274,0.5918,7186,0.09642,0.0,254,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.1813
+134,Dunava Costel Neculai,PSD,Deputat,37,1,439,0.9482,2582,0.00659,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.502
+135,Dunca Marius-Alexandru,PSD,Senator,26,1,332,0.7171,1595,0.00226,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.2301
+136,Echert Adrian,USR,Deputat,111,2,385,0.8315,4180,0.00412,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.8709
+137,Enache Diana,AUR,Deputat,55,0,257,0.5551,3386,0.0432,0.0,240,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.856
+138,Enache Mihai-Adrian,AUR,Deputat,113,2,430,0.9287,7153,0.08198,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.9663
+139,Enachi Raisa,POT/UPR,Deputat,99,45,365,0.7883,2218,0.00861,0.000178,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.8443
+140,Ene Gabriela-Corina,PSD,Deputat,80,1,442,0.9546,4708,0.00914,0.009704,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.3858
+141,Făget Mădălin-Laurenţiu,POT/UPR,Deputat,69,2,426,0.9201,2896,0.01132,0.000206,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.2595
+142,Fechet Mircea,PNL,Deputat,70,0,395,0.8531,2904,0.00322,1.9e-05,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.9487
+143,Federovici Doina-Elena,PSD,Senator,156,26,447,0.9654,6623,0.01074,0.213156,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,14.1842
+144,Fejér László-Ödön,UDMR,Senator,49,0,379,0.8186,1952,0.0025,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.0777
+145,Fenechiu Cătălin-Daniel,PNL,Senator,86,2,377,0.8143,2574,0.00244,0.001191,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.7619
+146,Feodor Silviu,Minorități,Deputat,26,0,396,0.8553,1283,0.00213,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,6.9094
+147,Fifor Mihai-Viorel,PSD,Deputat,29,1,399,0.8618,2232,0.00384,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.8542
+148,Firczak Iulius Marian,Minorități,Deputat,17,1,343,0.7408,824,0.00135,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,5.4433
+149,Florea Gabriel-Florinel,AUR,Deputat,93,0,345,0.7451,5908,0.07066,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.7174
+150,Floroiu Ionel,PSD,Senator,45,0,391,0.8445,2580,0.00347,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.4945
+151,Flutur Gheorghe,PNL,Senator,13,0,259,0.5594,615,0.00065,0.0,253,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,5.4276
+152,Fodoca Liviu-Iulian,Neafiliați,Senator,40,2,408,0.8812,1590,0.0051,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,7.6664
+153,Furtună Mirela,PSD,Deputat,34,0,400,0.8639,2412,0.00498,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.6384
+154,Gal Călin-Graţian,PNL,Deputat,104,0,403,0.8704,3939,0.00453,0.006017,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.7654
+155,Gál Károly,UDMR,Deputat,99,0,408,0.8812,3911,0.00495,0.011117,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,11.0179
+156,Ganţ Ovidiu-Victor,Minorități,Deputat,15,1,276,0.5961,597,0.00061,0.0,263,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,4.5319
+157,Gavrilă Anamaria,POT/UPR,Deputat,35,0,303,0.6544,980,0.0037,5.6e-05,261,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,6.3299
+158,Gavrilă Bianca-Eugenia,POT/UPR,Deputat,19,0,167,0.3607,548,0.00347,0.0,166,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,5.335
+159,Gavrilescu Graţiela-Leocadia,PSD,Deputat,49,0,445,0.9611,3588,0.01113,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.618
+160,Geamănu Ștefan,AUR,Senator,161,0,342,0.7387,9867,0.13135,9e-06,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6541
+161,Georgescu Gheorghe-Daniel,PSD,Deputat,62,2,447,0.9654,3981,0.01016,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.3528
+162,Gheorghe Andrei-Daniel,PNL,Deputat,25,3,287,0.6199,905,0.00109,0.0,270,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,7.1599
+163,Gheorghe Daniel-Paul-Romeo,AUR,Senator,58,0,408,0.8812,3241,0.03025,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.0218
+164,Gheorghe Ionel,AUR,Deputat,144,0,348,0.7516,8937,0.11554,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5286
+165,Gheorghe Mihai-Claudiu,AUR,Deputat,74,0,281,0.6069,4956,0.066,0.0,256,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.5397
+166,Gheorghiu Andrei-Florin,USR,Deputat,149,0,401,0.8661,5256,0.00498,0.006455,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.3586
+167,Ghera Giureci-Slobodan,Minorități,Deputat,34,0,428,0.9244,1703,0.00327,0.001351,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,7.2623
+168,Gherasim Laura,AUR,Deputat,94,0,315,0.6803,6256,0.0808,0.0,266,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.0023
+169,Ghigiu Alexandru-Mihai,PSD,Deputat,108,4,452,0.9762,5527,0.01056,0.028026,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,13.1627
+170,Ghinea Cristian,USR,Senator,70,1,376,0.8121,2798,0.00243,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.0536
+171,Ghiță Robert-Daniel,POT/UPR,Senator,25,1,190,0.4104,693,0.00219,0.0,187,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,6.1774
+172,Gima George,USR,Deputat,115,0,415,0.8963,4774,0.00494,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.9874
+173,Giurgiu Adrian,USR,Deputat,115,0,404,0.8726,4358,0.00501,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.9864
+174,Gliga Dumitriţa,PSD,Deputat,38,1,414,0.8942,2624,0.00534,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.7537
+175,Goidescu Ionel,SOS RO,Deputat,59,4,276,0.5961,1843,0.00913,0.0,253,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.8131
+176,Gorghiu Alina-Ştefania,PNL,Deputat,77,10,408,0.8812,3308,0.0045,0.000748,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.1447
+177,Govor Mircea-Vasile,PSD,Deputat,115,0,444,0.959,5142,0.01152,0.005616,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.5349
+178,Graur Cătălin,PSD,Senator,45,0,350,0.7559,2305,0.00312,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.2395
+179,Grindeanu Sorin Mihai,PSD,Deputat,18,2,339,0.7322,1140,0.00188,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,6.1699
+180,Grofu Daniel,POT/UPR,Deputat,71,0,403,0.8704,2536,0.01231,0.010841,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.2241
+181,Grosaru Ioana,Minorități,Deputat,5,0,299,0.6458,547,0.00197,0.0,275,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,3.7566
+182,Grosu Veronica,AUR,Deputat,107,0,406,0.8769,6825,0.08494,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.0
+183,Groza Călin-Florin,Neafiliați,Deputat,93,1,452,0.9762,4081,0.01559,0.031026,286,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,11.0503
+184,Gurlui Silviu-Octavian,AUR,Deputat,185,3,434,0.9374,11558,0.14237,0.031148,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.8462
+185,Guşă Andrei-Cosmin,AUR,Deputat,61,0,288,0.622,3485,0.03809,0.0,257,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.4737
+186,Hagiu Augustin-Florin,PSD,Deputat,88,0,450,0.9719,5146,0.01278,0.011907,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.9056
+187,Hajdu Gábor,UDMR,Deputat,54,1,370,0.7991,2183,0.00265,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.377
+188,Hangan Pollyanna-Hanellore,USR,Deputat,105,0,405,0.8747,4352,0.00459,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.8527
+189,Holban Georgeta-Carmen,PSD,Deputat,55,0,438,0.946,3413,0.00694,0.0023,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.0338
+190,Horga Maria-Gabriela,PNL,Senator,75,7,378,0.8164,2719,0.0027,0.000402,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.8764
+191,Hristu Cosmin,AUR,Deputat,100,0,295,0.6371,6416,0.08382,0.0,260,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.0611
+192,Humelnicu Marius,PSD,Senator,49,1,403,0.8704,2675,0.00463,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.5389
+193,Huţucă Bogdan-Iulian,PNL,Deputat,66,1,400,0.8639,2745,0.00341,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.5011
+194,Iacob Constantin-Ciprian,AUR,Senator,171,1,368,0.7948,10320,0.13707,3.3e-05,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7103
+195,Iagăr Monica,AUR,Deputat,150,0,413,0.892,9771,0.12174,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5629
+196,Iancu Marius-Ionel,PSD,Deputat,6,0,213,0.46,431,0.00068,0.0,212,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,4.1018
+197,Intotero Natalia-Elena,PSD,Deputat,55,1,423,0.9136,3431,0.00578,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.9885
+198,Ion Nicolae-Mirel,SOS RO,Deputat,47,0,279,0.6026,1701,0.00897,0.0,254,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.5973
+199,Ion Stelian-Cristian,USR,Deputat,83,0,333,0.7192,3051,0.0027,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.5029
+200,Ionescu Monica,Neafiliați,Deputat,23,17,198,0.4276,378,0.00218,0.0,193,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,4.2086
+201,Ionescu Radu-Mihail,Neafiliați,Deputat,20,0,197,0.4255,543,0.00415,0.0,193,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,4.3952
+202,Ionescu Tudor,SOS RO,Deputat,67,1,294,0.635,2061,0.00946,0.001365,257,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.1248
+203,Iordache Ion,PNL,Deputat,25,1,254,0.5486,965,0.00086,0.0,250,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,7.121
+204,Iosub Cosmin-Teodor,AUR,Deputat,172,0,420,0.9071,10737,0.13542,5.5e-05,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7199
+205,Irimia Ancuţa-Florina,POT/UPR,Deputat,38,0,280,0.6048,1147,0.0053,3.7e-05,254,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.0978
+206,Isac Marius-Adrian,PSD,Deputat,71,0,446,0.9633,4803,0.01353,0.002216,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.281
+207,Ivan Bogdan-Gruia,PSD,Deputat,19,0,355,0.7667,1419,0.00262,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,7.2634
+208,Jianu Iosif-Florin,PNL,Deputat,53,0,427,0.9222,2417,0.006,0.001589,286,C4,SOS RO + POT/UPR + Neafiliați,Da,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C1,AUR + SOS RO + POT/UPR,Da,C3,PNL,9.4727
+209,Jitaru Ovidiu,PNL,Senator,73,0,393,0.8488,2604,0.00301,0.003124,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.7193
+210,Kántor Boglárka,UDMR,Deputat,80,0,406,0.8769,3083,0.00369,0.000117,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.3056
+211,Kelemen Hunor,UDMR,Deputat,46,1,362,0.7819,1929,0.00268,0.004301,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,8.9653
+212,Kolcsár Anquetil-Károly,UDMR,Deputat,76,0,413,0.892,3213,0.0043,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.0185
+213,Koler Eduard-Virgil,AUR,Deputat,78,0,395,0.8531,5357,0.06524,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.6072
+214,Könczei Csaba,UDMR,Deputat,94,0,407,0.879,3683,0.00431,0.004006,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.7735
+215,Kondor Ágota,UDMR,Senator,71,1,406,0.8769,2908,0.00333,0.000187,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.081
+216,Kovács Maté,UDMR,Senator,58,1,349,0.7538,2178,0.00176,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.6907
+217,Kroncsiş Sebastian-Andrei,POT/UPR,Deputat,47,0,266,0.5745,1158,0.00537,0.000552,248,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.5902
+218,Kulcsár-Terza József-György,UDMR,Deputat,47,0,356,0.7689,1902,0.00206,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.3006
+219,Ladányi László-Zsolt,UDMR,Deputat,81,1,385,0.8315,3049,0.00293,0.000178,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.5905
+220,Lăpuşan Remus-Gabriel,PSD,Deputat,101,0,442,0.9546,4834,0.00978,0.000103,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.3311
+221,Lavric Sorin,AUR,Senator,158,0,222,0.4795,9597,0.1329,0.0,212,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6633
+222,Lazăr Teodor,USR,Deputat,50,0,345,0.7451,1857,0.00213,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,8.5978
+223,Lăzăroi Ioan,SOS RO,Deputat,45,0,119,0.257,1022,0.0027,0.0,119,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.0795
+224,Lipă Elisabeta,PSD,Deputat,47,0,426,0.9201,3265,0.00817,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.3974
+225,Longher Ghervazen,Minorități,Deputat,41,0,430,0.9287,2084,0.00722,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.2356
+226,Lőrincz Ştefan-Iulian,USR,Deputat,79,0,370,0.7991,2993,0.00275,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.4557
+227,Lovin Ramona,AUR,Deputat,145,0,414,0.8942,9308,0.11719,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5293
+228,Lungu Romeo-Daniel,PSD,Deputat,54,1,435,0.9395,3265,0.00643,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.1146
+229,Macovei Ilie Simona-Elena,SOS RO,Deputat,63,4,340,0.7343,2019,0.01046,0.0,275,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.3326
+230,Magyar Loránd-Bálint,UDMR,Deputat,88,0,386,0.8337,3212,0.00303,0.001992,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.5785
+231,Mălăiescu Luca,PSD,Senator,32,1,384,0.8294,1984,0.00321,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.5354
+232,Manea Dumitru,SOS RO,Senator,29,3,159,0.3434,715,0.00147,0.0,158,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,6.9562
+233,Manole Petre-Florin,PSD,Deputat,21,1,370,0.7991,1175,0.00199,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,5.9698
+234,Manta Claudiu,PSD,Deputat,50,0,433,0.9352,3190,0.0068,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.7949
+235,Mărgărit Mitică-Marius,PSD,Deputat,30,0,383,0.8272,2079,0.00415,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.1949
+236,Mărginean Lucian,PSD,Senator,36,0,353,0.7624,1758,0.00369,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.6359
+237,Marian Călin-Petru,PNL,Senator,63,1,365,0.7883,2456,0.00222,0.000887,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.3495
+238,Marinescu Radu,PSD,Deputat,15,0,317,0.6847,1011,0.00231,0.0,278,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,6.7254
+239,Markó Attila-Gabor,UDMR,Deputat,88,0,414,0.8942,3424,0.00399,0.000542,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.5642
+240,Marussi George-Nicolae,USR,Deputat,115,0,392,0.8467,4338,0.00427,2.8e-05,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.9994
+241,Matache Oana,PSD,Deputat,16,0,297,0.6415,908,0.00242,0.0,270,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,6.4856
+242,Matei Aneta,PNL,Deputat,79,12,404,0.8726,3261,0.00399,0.002426,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.325
+243,Matei Sergiu-Lucian,POT/UPR,Deputat,66,1,335,0.7235,1828,0.00885,9e-06,275,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.5957
+244,Matichescu Mirela-Florenţa,PSD,Deputat,83,0,452,0.9762,5217,0.01368,0.010611,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.5836
+245,Matieş Călin-Gheorghe,AUR,Deputat,140,0,402,0.8683,8811,0.10655,0.001262,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.4317
+246,Mazilu Liviu-Lucian,PSD,Senator,45,0,393,0.8488,2541,0.00356,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.476
+247,Merka Adrian-Miroslav,Minorități,Deputat,47,0,441,0.9525,2560,0.00758,2.8e-05,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.975
+248,Miclău Samuel-Virgil,AUR,Deputat,126,0,366,0.7905,8014,0.10626,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.3382
+249,Mihăescu Mugur,AUR,Deputat,92,0,403,0.8704,6006,0.06987,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.7339
+250,Mihai Daniela,PSD,Senator,71,2,415,0.8963,3546,0.00552,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.4783
+251,Mihaiu Radu-Nicolae,USR,Deputat,70,0,335,0.7235,2615,0.00232,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.2272
+252,Mihalcea Ioan,PSD,Deputat,27,0,424,0.9158,2335,0.00446,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.1045
+253,Mihalcea Remus-Gabriel,PSD,Deputat,26,0,417,0.9006,2180,0.00508,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.8597
+254,Mihalcea Silvia-Claudia,PSD,Deputat,87,1,423,0.9136,4305,0.00658,0.002888,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.0237
+255,Mihuţi Bogdan-Florian,PSD,Deputat,54,0,428,0.9244,3679,0.00789,9e-06,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.1222
+256,Miklós Zoltán,UDMR,Deputat,84,0,408,0.8812,3398,0.00394,0.000505,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.4273
+257,Mina Marian,PSD,Deputat,49,0,405,0.8747,2902,0.00523,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.5275
+258,Mîndrescu Nicolae,AUR,Deputat,110,0,294,0.635,7005,0.09256,0.0,258,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.1496
+259,Mîndroc Cătălin-Viorel,PSD,Deputat,31,0,425,0.9179,2206,0.00479,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.0151
+260,Mîndru Cătălin-Emil,USR,Senator,122,0,381,0.8229,4162,0.00323,9e-06,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.976
+261,Mircescu Ion-Narcis,USR,Senator,78,1,382,0.8251,2969,0.0027,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.4448
+262,Miruţă Radu-Dinel,USR,Deputat,14,0,200,0.432,621,0.00043,0.0,199,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,5.5896
+263,Mititelu Eduard-Tatian,PNL,Deputat,83,5,419,0.905,3364,0.00486,0.023487,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,12.1464
+264,Mitrea Dumitrina,AUR,Deputat,154,0,402,0.8683,9821,0.12724,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6037
+265,Mocanu Adrian,PNL,Deputat,28,0,275,0.594,1156,0.0009,0.0,264,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,7.235
+266,Mohan Aurel-George,PSD,Senator,39,0,408,0.8812,2219,0.00336,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.1509
+267,Moise Sorin,PSD,Senator,41,1,386,0.8337,2285,0.00302,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.8651
+268,Moiseev Alexandrin,PNL,Deputat,42,0,415,0.8963,2106,0.00557,1.4e-05,286,C1,PSD + UDMR + Minorități,Da,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Da,C3,PNL,8.9328
+269,Moisin Radu-Marin,PNL,Deputat,49,0,349,0.7538,1717,0.00201,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.6568
+270,Molnar Andrei,UDMR,Deputat,90,0,409,0.8834,3572,0.00394,0.001276,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.8371
+271,Morar Lucian-Ioan-Titus,PSD,Deputat,45,0,443,0.9568,3028,0.00843,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.9071
+272,Moș Patricia Simina Arina,PNL,Deputat,104,0,417,0.9006,4214,0.00507,0.005264,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.7698
+273,Moşteanu Liviu-Ionuţ,USR,Deputat,22,0,151,0.3261,835,0.00049,0.0,149,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,7.0333
+274,Muncaciu Sorin-Titus,AUR,Deputat,118,0,403,0.8704,7408,0.09622,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.1966
+275,Munteanu Valeriu,AUR,Deputat,105,1,415,0.8963,7174,0.08872,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.1029
+276,Murad Mohammad,AUR,Deputat,11,0,276,0.5961,670,0.00554,0.0,257,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,5.1082
+277,Murariu Oana,USR,Deputat,119,2,374,0.8078,4145,0.00374,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.9105
+278,Muraru Iulian-Alexandru,PNL,Deputat,58,0,331,0.7149,1931,0.00172,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.3881
+279,Muşat Doru-Lucian,AUR,Deputat,170,1,428,0.9244,10735,0.13005,0.01978,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7358
+280,Nacov Gheorghe,Minorități,Deputat,23,3,352,0.7603,1130,0.00177,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,6.3885
+281,Năcuţă Sorin,PNL,Deputat,77,0,397,0.8575,3157,0.00349,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.9404
+282,Nagy Szabolcs,UDMR,Deputat,68,0,385,0.8315,2574,0.00249,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.7515
+283,Nagy Vasile,SOS RO,Deputat,50,11,293,0.6328,1337,0.00419,0.0,261,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.6637
+284,Nassar Rodica,PSD,Deputat,33,0,411,0.8877,2374,0.00425,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.3367
+285,Neacşu Andreea-Firuţa,PNL,Deputat,73,0,427,0.9222,3196,0.01329,0.000963,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.0555
+286,Neacşu Marian,PSD,Deputat,10,1,323,0.6976,790,0.00149,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,4.5885
+287,Neagu Nicolae,PNL,Senator,30,0,301,0.6501,1335,0.0013,0.0,274,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,7.5886
+288,Neagu Petre-Emanoil,PNL,Deputat,73,0,454,0.9806,4255,0.01311,0.0,286,C1,PSD + UDMR + Minorități,Da,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Da,C3,PNL,11.3846
+289,Neamţu George-Mihail,AUR,Deputat,26,0,366,0.7905,1836,0.01824,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.6913
+290,Neaţă Eugen,PSD,Deputat,55,1,443,0.9568,3533,0.00696,9e-06,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.0186
+291,Neculaescu Laurenţiu Adrian,PSD,Deputat,31,1,396,0.8553,2225,0.00369,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.3577
+292,Negoescu Mihai-Bogdan,AUR,Deputat,145,0,397,0.8575,9193,0.12071,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5578
+293,Negoi Eugen-Remus,USR,Senator,128,0,395,0.8531,4529,0.00366,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.9687
+294,Negrea Petru-Gabriel,AUR,Deputat,95,0,425,0.9179,6239,0.07521,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.8599
+295,Negru Corneliu,AUR,Senator,63,6,280,0.6048,3649,0.04817,0.0,256,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.9383
+296,Nicolae Dan-Mihai,POT/UPR,Deputat,59,0,329,0.7106,1782,0.00911,0.0,273,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.2109
+297,Nicula Mircea-Cristian,PSD,Senator,58,0,422,0.9114,3272,0.00612,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.8884
+298,Niculescu-Ţâgârlaş Cristian-Augustin,PNL,Senator,75,4,384,0.8294,2428,0.00254,0.001085,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.6104
+299,Novák Levente,UDMR,Senator,44,0,355,0.7667,1705,0.00188,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.056
+300,Oancea Silviu-Florin,AUR,Deputat,88,0,390,0.8423,5850,0.07416,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.7613
+301,Oltenaşu Sorin-George,SOS RO,Deputat,78,1,340,0.7343,2346,0.01152,0.000159,275,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.3633
+302,Onea Olga,AUR,Senator,52,0,383,0.8272,2212,0.01435,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,Da,C2,AUR,C3,SOS RO + POT/UPR + Neafiliați,Da,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.6044
+303,Oprea Octavian,PNL,Deputat,120,1,416,0.8985,4653,0.00509,0.094429,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,11.8426
+304,Oprea Ştefan-Radu,PSD,Senator,11,1,261,0.5637,623,0.00118,0.0,255,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,5.119
+305,Oprinoiu Aurel,USR,Senator,86,0,359,0.7754,3308,0.00258,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.5248
+306,Orban Carmen,PSD,Senator,57,0,401,0.8661,3056,0.00514,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.9021
+307,Păduraru Răducu-Adrian,PSD,Senator,42,0,376,0.8121,2440,0.00327,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.3514
+308,Pălărie Ştefan,USR,Senator,79,1,367,0.7927,2942,0.00253,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.1645
+309,Pambuccian Varujan,Minorități,Deputat,6,0,191,0.4125,253,0.00027,0.0,190,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,3.0205
+310,Pandea Ciprian,PNL,Deputat,90,3,414,0.8942,3568,0.00443,0.008335,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.4888
+311,Parasca Teofil,AUR,Senator,151,0,268,0.5788,9390,0.12937,0.0,252,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6242
+312,Paraschiv Ciprian-Constantin,AUR,Deputat,147,0,435,0.9395,9676,0.11488,7.5e-05,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5373
+313,Paraschivescu Ovidiu-Romulus,USR,Deputat,136,0,409,0.8834,4754,0.00522,0.000612,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.1298
+314,Pascalini Nini-Alexandru,SOS RO,Deputat,72,14,250,0.54,1419,0.00457,1.9e-05,232,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.4623
+315,Pascariu Mihai-Cosmin,AUR,Deputat,141,0,390,0.8423,9028,0.11902,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5439
+316,Păsculescu Veta,PNL,Senator,69,1,372,0.8035,2596,0.00275,0.000148,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.425
+317,Păucean-Fernandes Luminița,AUR,Senator,154,0,292,0.6307,9475,0.12817,0.0,257,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6174
+318,Pauliuc Nicoleta,PNL,Senator,87,7,402,0.8683,3124,0.0036,0.008424,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.7701
+319,Păun Ana-Cynthia-Ioana,USR,Senator,136,0,387,0.8359,4761,0.00372,0.024455,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.3319
+320,Păun Nicolae,Minorități,Deputat,18,0,318,0.6868,685,0.00115,0.0,275,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,5.3692
+321,Păunescu Silviu-Titus,AUR,Deputat,130,0,340,0.7343,8100,0.1071,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.3862
+322,Peia Ninel,SOS RO,Senator,50,14,425,0.9179,1753,0.00473,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.934
+323,Peiu Grigore-Adrian,SOS RO,Senator,55,0,431,0.9309,2186,0.00557,0.000351,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.3489
+324,Peiu Petrișor-Gabriel,AUR,Senator,178,0,376,0.8121,10701,0.1424,0.001959,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7586
+325,Peţa-Ştefănescu Eliza-Mădălina,PSD,Deputat,33,0,387,0.8359,2377,0.00391,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.4092
+326,Petre George-Cezar,AUR,Senator,159,0,400,0.8639,9789,0.13083,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6473
+327,Petrea Dorin Silviu,SOS RO,Senator,73,4,442,0.9546,2842,0.00703,0.014633,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C1,PSD + PNL + USR,Da,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.1773
+328,Petreţchi Nicolae-Miroslav,Minorități,Deputat,31,0,388,0.838,1640,0.00241,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.3114
+329,Pîclişan Gheorghe-Petru,Neafiliați,Deputat,77,5,403,0.8704,3164,0.01661,0.018158,286,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,10.5292
+330,Pintea Paul-Ciprian,POT/UPR,Senator,23,0,209,0.4514,746,0.00244,0.0,200,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,6.2484
+331,Pirtea Marilen-Gabriel,PNL,Deputat,11,0,204,0.4406,376,0.00061,0.0,202,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,4.2202
+332,Pistru-Popa Simona-Geanina,PNL,Deputat,97,0,406,0.8769,4074,0.00547,0.009364,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.6272
+333,Plăeșu Laurențiu,AUR,Senator,156,0,326,0.7041,9440,0.12555,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6061
+334,Plopeanu Rodica,PSD,Deputat,83,0,442,0.9546,3976,0.01396,0.051668,286,C4,SOS RO + POT/UPR + Neafiliați,Da,C1,PSD + UDMR + Minorități,C3,SOS RO + POT/UPR + Neafiliați,Da,C1,PSD + PNL + USR,C1,AUR + SOS RO + POT/UPR,Da,C2,PSD + Minorități,11.7437
+335,Plujar Andrei George,USR,Deputat,162,0,406,0.8769,5414,0.00519,0.021266,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.4272
+336,Ponta Victor-Viorel,POT/UPR,Deputat,16,0,287,0.6199,759,0.00244,0.0,260,C1,PSD + UDMR + Minorități,Da,C4,SOS RO + POT/UPR + Neafiliați,C1,PSD + PNL + USR,Da,C3,SOS RO + POT/UPR + Neafiliați,C2,PSD + Minorități,Da,C1,AUR + SOS RO + POT/UPR,5.4966
+337,Popa Alexandru,PNL,Deputat,27,2,295,0.6371,901,0.00105,0.0,275,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,6.1621
+338,Popa Cristian-Alexandru,POT/UPR,Deputat,43,0,233,0.5032,1266,0.00793,0.002076,220,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.1867
+339,Popa Dorin,PSD,Deputat,60,1,441,0.9525,3674,0.01401,0.00209,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.0198
+340,Popa George-Adrian,PSD,Deputat,33,1,421,0.9093,2601,0.00557,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.6
+341,Popa Maricel,PSD,Deputat,45,0,434,0.9374,3196,0.0062,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.4244
+342,Popa Ştefan-Ovidiu,PSD,Deputat,43,0,401,0.8661,2368,0.00463,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.6735
+343,Popescu Antonio-Gabi,AUR,Deputat,139,0,312,0.6739,8845,0.11803,0.0,264,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5227
+344,Popovici Florin-Cornel,AUR,Deputat,118,0,377,0.8143,7585,0.09514,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.2017
+345,Porumboiu Gabriela,POT/UPR,Deputat,72,1,379,0.8186,2246,0.01138,0.003838,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.8293
+346,Potecă Vasilică,AUR,Senator,48,0,304,0.6566,3202,0.04107,0.0,261,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.622
+347,Predoiu Marian-Cătălin,PNL,Senator,3,2,2,0.0043,2,0.0,0.0,2,C1,PSD + UDMR + Minorități,Da,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Da,C3,PNL,0.9002
+348,Presură Alexandra,PSD,Senator,42,2,408,0.8812,2470,0.00335,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.3071
+349,Priceputu Vasilică,PSD,Deputat,40,0,420,0.9071,2437,0.00733,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.7907
+350,Priescu Ionelia-Florenţa,AUR,Deputat,148,0,414,0.8942,9409,0.11587,0.001538,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5102
+351,Prişcă Răzvan-Sorin,PNL,Deputat,23,1,297,0.6415,848,0.00135,0.0,275,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,6.0345
+352,Prună Cristina-Mădălina,USR,Deputat,65,2,379,0.8186,2572,0.00321,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.1504
+353,Puiu Ovidiu,PSD,Senator,38,0,393,0.8488,2316,0.00322,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.874
+354,Puşcaşu Lucian-Florin,AUR,Deputat,94,0,402,0.8683,6342,0.07905,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.8935
+355,Pușcașu Petre,AUR,Deputat,180,0,415,0.8963,11465,0.14392,0.005423,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7885
+356,Răcuci Claudiu-Vasile,PNL,Senator,38,0,346,0.7473,1616,0.00154,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,7.7011
+357,Radu Fabian-Cristian,AUR,Deputat,79,0,407,0.879,5014,0.06055,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.34
+358,Răducanu Sebastian,PSD,Deputat,27,0,384,0.8294,1881,0.00301,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.5579
+359,Răducea Gheorghe-Valentin,POT/UPR,Deputat,61,0,360,0.7775,1942,0.00934,0.00489,277,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.8093
+360,Rafila Alexandru,PSD,Deputat,23,0,409,0.8834,1835,0.00421,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.0923
+361,Resmeriţă Cornel-Cristian,PSD,Senator,29,1,395,0.8531,1878,0.003,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.1234
+362,Rigman Ciprian-Doru,USR,Deputat,129,0,373,0.8056,4298,0.0041,0.004876,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.2641
+363,Rinder Ana-Smaranda,PSD,Deputat,63,0,441,0.9525,3980,0.00831,0.000458,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.5152
+364,Robe Liviu Sorin,POT/UPR,Senator,27,1,204,0.4406,692,0.00229,0.0,197,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,5.9461
+365,Rodeanu Bogdan-Ionel,USR,Deputat,121,0,396,0.8553,4552,0.00396,0.009822,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.1418
+366,Rogobete Alexandru-Florin,PSD,Deputat,15,0,371,0.8013,1351,0.00249,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,6.919
+367,Roman Florin-Claudiu,PNL,Deputat,99,5,401,0.8661,3616,0.00427,0.001272,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.4264
+368,Roman Marius-Valentin,AUR,Senator,150,0,275,0.594,9371,0.1272,0.0,254,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6071
+369,Roşca Mircea,PNL,Deputat,26,0,223,0.4816,962,0.00061,0.0,217,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,7.2405
+370,Rujan Ion-Cristinel,PSD,Senator,48,0,389,0.8402,2304,0.00317,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.1497
+371,Rus Vasile-Ciprian,USR,Senator,165,17,400,0.8639,5052,0.0046,0.000368,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.224
+372,Rusu Ioan-Cristian,SOS RO,Senator,32,1,327,0.7063,1020,0.00269,0.0,275,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,7.2681
+373,Rusu Petrică Lucian,PNL,Senator,71,0,373,0.8056,2803,0.00265,0.003712,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.8409
+374,Rusu Sebastian-Mihai,PNL,Deputat,68,0,404,0.8726,2633,0.00369,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.7751
+375,Samoilă Ion,PSD,Deputat,93,0,448,0.9676,5101,0.01091,0.01369,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.6862
+376,Sandu Mircea-Ionuț,AUR,Senator,155,0,406,0.8769,9933,0.1289,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6146
+377,Sandu Viorica,PSD,Deputat,83,0,447,0.9654,4733,0.01009,0.001122,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,12.4296
+378,Sava Clement,SOS RO,Senator,39,3,406,0.8769,1437,0.00413,0.0,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.2864
+379,Scarlat George,PNL,Deputat,48,2,388,0.838,1760,0.00242,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.32
+380,Şendroiu Vlad-Ioan,USR,Deputat,153,0,406,0.8769,5811,0.00553,0.004899,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.4288
+381,Şerban Ciprian-Constantin,PSD,Deputat,30,0,354,0.7646,1743,0.00321,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.3751
+382,Şerban George Cătălin,PNL,Deputat,40,0,279,0.6026,1393,0.00154,0.0,263,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.3619
+383,Şerban Gianina,AUR,Deputat,103,0,429,0.9266,6973,0.08153,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.9728
+384,Seres Denes,UDMR,Deputat,55,0,358,0.7732,2019,0.00236,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.3869
+385,Sighiartău Robert-Ionatan,PNL,Deputat,71,1,390,0.8423,3049,0.00331,1.9e-05,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,9.8371
+386,Silegeanu Cătălin,AUR,Senator,151,5,312,0.6739,8944,0.12153,0.0,266,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.554
+387,Simion George-Nicolae,AUR,Deputat,165,0,425,0.9179,10471,0.13382,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6766
+388,Simu Aurora-Tasica,Neafiliați,Deputat,79,0,428,0.9244,3501,0.01771,0.001131,286,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,10.5686
+389,Şipoș Eugen-Cristian,AUR,Senator,143,1,341,0.7365,8767,0.11652,0.0,275,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.4794
+390,Şipoș Sorin-Gheorghe,USR,Senator,100,0,379,0.8186,3785,0.00313,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.6583
+391,Solomon Adrian,PSD,Deputat,35,1,428,0.9244,2121,0.00459,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.1729
+392,Spătaru Elena-Simona,USR,Senator,87,0,378,0.8164,3204,0.00273,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.415
+393,Spau Dumitru,AUR,Senator,156,0,232,0.5011,9559,0.13229,0.0,221,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6546
+394,Stan Ioan,PSD,Senator,28,0,312,0.6739,1637,0.00182,0.0,275,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.305
+395,Stancu Ionel,Minorități,Deputat,34,0,395,0.8531,1550,0.00235,0.002912,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,7.3599
+396,Stănescu Paul,PSD,Senator,12,0,276,0.5961,806,0.00105,0.0,263,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,6.2169
+397,Stănescu Vetuţa,PNL,Deputat,79,0,402,0.8683,3312,0.00395,9e-06,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.2163
+398,Ştefănache Gheorghe,USR,Senator,109,0,397,0.8575,3981,0.00335,0.000905,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,9.7757
+399,Ştefănescu Daniela,AUR,Senator,131,1,392,0.8467,8043,0.10569,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.3376
+400,Stelea Niculina,AUR,Senator,158,0,444,0.959,9081,0.10777,0.06695,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7935
+401,Ştirbu Gigel-Sorinel,PNL,Deputat,49,6,350,0.7559,1702,0.00174,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.231
+402,Stoenică Irina-Florentina,PSD,Deputat,65,0,439,0.9482,4176,0.00824,0.001959,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.7439
+403,Stoica Alin-Bogdan,USR,Deputat,149,0,398,0.8596,5423,0.00503,0.016783,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.4734
+404,Stoica Bogdan-Alin,Minorități,Deputat,9,0,357,0.7711,755,0.00144,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,4.2693
+405,Stoica Ciprian-Titi,AUR,Senator,165,0,407,0.879,10049,0.12982,0.001159,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.6354
+406,Stoica Diana,USR,Deputat,128,2,407,0.879,4841,0.00474,0.009327,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.3228
+407,Stoica Ştefan-Bucur,PNL,Deputat,19,0,352,0.7603,1123,0.00145,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,6.6618
+408,Stoiciu Victoria,Neafiliați,Senator,60,5,394,0.851,2843,0.00391,0.00417,286,C1,PSD + UDMR + Minorități,—,,,C1,PSD + PNL + USR,—,,,C2,PSD + Minorități,—,,,10.8399
+409,Streinu Cercel Adrian,PSD,Senator,49,0,420,0.9071,2753,0.00445,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.329
+410,Stroe Felix,PSD,Senator,45,0,380,0.8207,2380,0.00325,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.4068
+411,Stroe Ionuţ-Marian,PNL,Deputat,22,0,262,0.5659,820,0.00083,0.0,253,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,6.5968
+412,Suciu Vasile-Daniel,PSD,Deputat,28,0,372,0.8035,1865,0.00302,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.8795
+413,Szabó Ödön,UDMR,Deputat,106,0,411,0.8877,3910,0.0046,0.018045,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,11.1295
+414,Szőke Ecaterina-Mariana,PSD,Deputat,43,0,445,0.9611,2771,0.00727,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.4801
+415,Tanasă Dan,AUR,Deputat,140,0,389,0.8402,8936,0.11261,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.4856
+416,Tanasă Ştefan,USR,Deputat,128,1,440,0.9503,4788,0.00704,0.029013,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.4011
+417,Tănăsescu Alina-Elena,PSD,Senator,42,0,395,0.8531,2599,0.00365,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.3249
+418,Tánczos Barna,UDMR,Senator,28,6,265,0.5724,842,0.00076,0.0,254,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,6.6107
+419,Tasnadi Istvan-Szilard,UDMR,Senator,79,3,402,0.8683,3074,0.00323,0.001861,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.6628
+420,Ţepeluş Laurenţiu-Cristinel,PSD,Senator,47,0,416,0.8985,2861,0.00568,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.3216
+421,Teslariu Andrei-Ionuţ,Neafiliați,Deputat,73,1,437,0.9438,2858,0.00604,0.016199,286,C3,PNL,—,,,C1,PSD + PNL + USR,—,,,C3,PNL,—,,,9.6155
+422,Tilea Dumitru,AUR,Deputat,145,0,403,0.8704,9283,0.11825,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.5786
+423,Tîlvăr Angel,PSD,Deputat,23,0,357,0.7711,1775,0.00269,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.2463
+424,Ţintă Ştefan,PSD,Deputat,45,0,421,0.9093,2886,0.00619,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.2187
+425,Ţiplea Dumitru,PNL,Deputat,110,0,408,0.8812,3972,0.00428,0.005624,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.8063
+426,Ţiu Mihai-Adrian,SOS RO,Deputat,83,0,401,0.8661,2727,0.01181,0.002945,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.4972
+427,Toader Bogdan-Andrei,PSD,Deputat,42,0,431,0.9309,2819,0.00625,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.0829
+428,Toader Elena-Laura,SOS RO,Deputat,58,0,274,0.5918,1535,0.00551,0.0,252,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.7502
+429,Ţoiu Oana-Silvia,USR,Deputat,26,2,253,0.5464,899,0.00081,0.0,247,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,6.8743
+430,Toma Ilie,PSD,Deputat,105,0,454,0.9806,6063,0.01776,0.136041,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,14.4777
+431,Tomoescu Ion-Alin,PSD,Deputat,66,0,447,0.9654,4197,0.00962,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.6303
+432,Trif Bogdan Gheorghe,PSD,Deputat,46,0,391,0.8445,3096,0.00522,2.3e-05,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.7404
+433,Turcan Raluca,PNL,Deputat,92,1,399,0.8618,3690,0.00404,0.002253,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.6573
+434,Turos Lóránd,UDMR,Senator,62,0,360,0.7775,2390,0.00253,0.001407,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.0346
+435,Tuşa Adriana-Diana,PSD,Deputat,33,0,421,0.9093,2323,0.00476,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.718
+436,Ungureanu Emanuel-Dumitru,USR,Deputat,148,0,398,0.8596,5268,0.00455,0.001664,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.289
+437,Vadim-Tudor Lidia,AUR,Deputat,124,0,418,0.9028,8142,0.09631,0.000295,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.2771
+438,Văduva Dumitru,USR,Deputat,136,0,384,0.8294,4792,0.00443,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,10.1699
+439,Vântu Cristian,AUR,Senator,86,0,298,0.6436,5403,0.07133,0.0,258,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.7035
+440,Varga Glad-Aurel,PNL,Senator,51,2,333,0.7192,2070,0.00159,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,8.9697
+441,Vârgă Mariana,POT/UPR,Deputat,91,0,396,0.8553,3416,0.01674,0.023641,286,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,10.754
+442,Vărşan Ciprian-Nicolae,AUR,Deputat,57,0,264,0.5702,3316,0.04464,0.0,254,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,9.9044
+443,Vasile Marian,AUR,Senator,163,0,221,0.4773,10017,0.13888,5e-06,215,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.7234
+444,Vass Levente,UDMR,Deputat,67,0,384,0.8294,2304,0.00293,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,9.631
+445,Vedinaş Verginia,SOS RO,Deputat,48,3,303,0.6544,1634,0.00816,0.0,261,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.3029
+446,Vela Gheorghe,Neafiliați,Senator,35,18,196,0.4233,495,0.0019,0.0,192,C4,SOS RO + POT/UPR + Neafiliați,—,,,C3,SOS RO + POT/UPR + Neafiliați,—,,,C1,AUR + SOS RO + POT/UPR,—,,,5.2794
+447,Vela Ion-Marcel,PNL,Deputat,77,0,425,0.9179,3523,0.00503,0.004455,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,10.1126
+448,Velcescu Florin-Bogdan,AUR,Deputat,147,0,416,0.8985,9235,0.11221,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.4748
+449,Veştea Mihail,PNL,Senator,39,1,374,0.8078,1668,0.002,0.0,286,C3,PNL,Nu,C3,PNL,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C3,PNL,Nu,C3,PNL,7.8882
+450,Vexler Silviu,Minorități,Deputat,22,3,340,0.7343,929,0.00144,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,5.6288
+451,Vidra Vlad-Andrei,SOS RO,Deputat,62,0,232,0.5011,1733,0.00825,0.0,218,C4,SOS RO + POT/UPR + Neafiliați,Nu,C4,SOS RO + POT/UPR + Neafiliați,C3,SOS RO + POT/UPR + Neafiliați,Nu,C3,SOS RO + POT/UPR + Neafiliați,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,8.6475
+452,Vlăescu Virgiliu-George,AUR,Senator,96,0,267,0.5767,5957,0.08148,0.0,248,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.0099
+453,Vlahu Nicolae,AUR,Senator,124,0,367,0.7927,7718,0.09971,0.0,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.3386
+454,Vlaşin Sorin,PSD,Senator,44,0,399,0.8618,2372,0.00393,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.3153
+455,Vulpescu Ioan,PSD,Deputat,20,1,376,0.8121,1565,0.00284,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,7.4057
+456,Vulpoiu Dorel,AUR,Deputat,189,0,434,0.9374,11748,0.14515,0.02033,286,C2,AUR,Nu,C2,AUR,C2,AUR,Nu,C2,AUR,C1,AUR + SOS RO + POT/UPR,Nu,C1,AUR + SOS RO + POT/UPR,11.8376
+457,Vuşcan Voicu,PSD,Deputat,78,2,439,0.9482,4177,0.01149,0.000631,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,11.9743
+458,Weber Mihai,PSD,Deputat,32,0,418,0.9028,2574,0.00493,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,9.5685
+459,Wiener Adrian,USR,Deputat,56,0,362,0.7819,2130,0.00202,0.0,286,C5,USR,Nu,C5,USR,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C4,USR,Nu,C4,USR,8.8551
+460,Zahoranszki Brigitta-Eva,UDMR,Deputat,93,0,407,0.879,3484,0.00382,0.00187,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C5,UDMR,Nu,C5,UDMR,10.7137
+461,Zakarias Zoltán,Neafiliați,Deputat,47,6,347,0.7495,1854,0.00177,0.0,286,C1,PSD + UDMR + Minorități,—,,,C1,PSD + PNL + USR,—,,,C5,UDMR,—,,,8.795
+462,Zamfir Daniel-Cătălin,PSD,Senator,26,1,373,0.8056,1728,0.00274,0.0,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,8.9549
+463,Zisopol Dragoş-Gabriel,Minorități,Deputat,60,0,449,0.9698,2995,0.00576,0.006035,286,C1,PSD + UDMR + Minorități,Nu,C1,PSD + UDMR + Minorități,C1,PSD + PNL + USR,Nu,C1,PSD + PNL + USR,C2,PSD + Minorități,Nu,C2,PSD + Minorități,10.1348

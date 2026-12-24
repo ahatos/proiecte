@@ -1,0 +1,17 @@
+algoritm,comunitate,eticheta,membri,deputati,senatori,PSD,PNL,USR,UDMR,Minorități,AUR,SOS RO,POT/UPR,Neafiliați,cheie
+Louvain,C1,PSD + UDMR + Minorități,180,132,48,124,3,0,31,18,0,0,1,3,Louvain|C1
+Louvain,C2,AUR,91,62,29,0,0,0,0,0,91,0,0,0,Louvain|C2
+Louvain,C3,PNL,71,51,20,0,70,0,0,0,0,0,0,1,Louvain|C3
+Louvain,C4,SOS RO + POT/UPR + Neafiliați,61,44,17,1,1,0,0,0,1,24,21,13,Louvain|C4
+Louvain,C5,USR,60,40,20,0,1,59,0,0,0,0,0,0,Louvain|C5
+Louvain,C6,Becali George (izolat),1,1,0,0,0,0,0,0,0,0,0,1,Louvain|C6
+Greedy modularity,C1,PSD + PNL + USR,314,224,90,124,75,59,31,18,0,1,1,5,Greedy modularity|C1
+Greedy modularity,C2,AUR,92,63,29,0,0,0,0,0,91,0,0,1,Greedy modularity|C2
+Greedy modularity,C3,SOS RO + POT/UPR + Neafiliați,57,42,15,1,0,0,0,0,1,23,21,11,Greedy modularity|C3
+Greedy modularity,C4,Becali George (izolat),1,1,0,0,0,0,0,0,0,0,0,1,Greedy modularity|C4
+Label propagation,C1,AUR + SOS RO + POT/UPR,152,106,46,1,1,0,0,0,92,24,21,13,Label propagation|C1
+Label propagation,C2,PSD + Minorități,148,110,38,124,3,0,0,18,0,0,1,2,Label propagation|C2
+Label propagation,C3,PNL,70,51,19,0,69,0,0,0,0,0,0,1,Label propagation|C3
+Label propagation,C4,USR,60,40,20,0,1,59,0,0,0,0,0,0,Label propagation|C4
+Label propagation,C5,UDMR,33,22,11,0,1,0,31,0,0,0,0,1,Label propagation|C5
+Label propagation,C6,Becali George (izolat),1,1,0,0,0,0,0,0,0,0,0,1,Label propagation|C6
