@@ -13,7 +13,7 @@ window.RCX = {
   ccol: (c) => window.RCX.CCOL[(parseInt(String(c).slice(1), 10) - 1) % 10],
   inCam: (r) => !window.RC.cam || r.camera === window.RC.cam,
   ALL: ['k-parl', 'k-mu', 'k-prop', 'k-com', 'k-ies', 'tk-alg', 'tk-n', 'tk-q', 'tk-ies', 'tk-cine', 'retea', 'legenda', 'profil', 'comp', 'legenda-partide', 'top', 'topp', 'tp-met', 'iesiti'],
-  MET: {propuneri: 'propuneri co-semnate', prim_semnatar: 'numărul de propuneri ca prim semnatar', centralitate_grad: 'centralitatea de grad', closeness: 'closeness ponderat', eigenvector: 'eigenvector ponderat', betweenness: 'betweenness ponderat'},
+  MET: {propuneri: 'propuneri co-semnate', prim_semnatar: 'numărul de propuneri ca prim semnatar al expunerii', centralitate_grad: 'centralitatea de grad', closeness: 'closeness ponderat', eigenvector: 'eigenvector ponderat', betweenness: 'betweenness ponderat'},
   fmt: (f) => f === 'centralitate_grad' ? window.RCX.ff(3) : f === 'closeness' ? window.RCX.ff(2) : f === 'eigenvector' || f === 'betweenness' ? window.RCX.ff(4) : window.RCX.fi
 };
 

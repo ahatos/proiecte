@@ -6,7 +6,7 @@
 <title>Rețeaua de co-semnare: comunități și centralitate</title>
 <meta name="description" content="Rețeaua de co-semnare a 1.334 de propuneri legislative din 2025–2026: 464 de parlamentari, comunități Louvain, greedy modularity și label propagation, centralități și topuri pe partide. Autor: Adrian Hatos.">
 <meta name="author" content="Adrian Hatos">
-<link rel="stylesheet" href="css/tema.css?v=20261224">
+<link rel="stylesheet" href="css/tema.css?v=20261224b">
 <script src="js/d3.min.js"></script>
 </head>
 <body>
@@ -75,7 +75,7 @@
   <header id="titlu">
     <h1>Rețeaua de co-semnare: comunități, nucleu și centralitate</h1>
     <p class="lead">Inițiative legislative depuse în 2025–2026, Senat și Camera Deputaților. <span data-draw="tk-alg">—</span> împarte rețeaua în <b data-draw="tk-n">—</b> comunități (modularitate <b data-draw="tk-q">—</b>); <b data-draw="tk-ies">—</b> <span data-draw="tk-cine">—</span> sunt într-o altă comunitate decât majoritatea colegilor de partid.</p>
-    <p class="intro">Când doi parlamentari semnează împreună o propunere legislativă, între ei se creează o legătură. Din cele 1.334 de propuneri din 2025–2026 rezultă o hartă a colaborărilor din Parlament. Harta arată dacă partidele lucrează izolat sau împreună și care parlamentari ies din tiparul propriului partid. Arată și cine e în nucleul activ, cine stă la periferie și cine leagă grupuri altfel separate. Topurile, pe total și pe fiecare partid, îi identifică pe cei mai activi inițiatori și pe cei mai bine conectați colegi.</p>
+    <p class="intro">Când doi parlamentari apar împreună pe lista oficială de inițiatori a unei propuneri legislative, între ei se creează o legătură. Din cele 1.334 de propuneri din 2025–2026 rezultă o hartă a colaborărilor din Parlament. Harta arată dacă partidele lucrează izolat sau împreună și care parlamentari ies din tiparul propriului partid. Arată și cine e în nucleul activ, cine stă la periferie și cine leagă grupuri altfel separate. Topurile, pe total și pe fiecare partid, îi identifică pe cei mai activi inițiatori și pe cei mai bine conectați colegi.</p>
   </header>
 
   <div class="ctl" id="filtre">
@@ -115,7 +115,7 @@
     <h2 style="margin-bottom:var(--cds-gap-sm)">Topuri</h2>
     <div class="tops">
       <div class="card top" id="top-propuneri" data-embeddable><h3>Cele mai multe propuneri co-semnate</h3><p class="mut">număr de propuneri pe care apare semnătura</p><ol data-draw="top" data-metric="propuneri" data-source="parlamentari"></ol></div>
-      <div class="card top" id="top-prim" data-embeddable><h3>Cel mai des prim semnatar</h3><p class="mut">propuneri la care e primul în lista de inițiatori a expunerii de motive</p><ol data-draw="top" data-metric="prim_semnatar" data-source="parlamentari"></ol></div>
+      <div class="card top" id="top-prim" data-embeddable><h3>Cel mai des primul semnatar al expunerii</h3><p class="mut">propuneri la care e primul nume din lista oficială de inițiatori</p><ol data-draw="top" data-metric="prim_semnatar" data-source="parlamentari"></ol></div>
       <div class="card top" id="top-grad" data-embeddable><h3>Centralitate de grad</h3><p class="mut">parteneri distincți de semnătură, împărțit la 463</p><ol data-draw="top" data-metric="centralitate_grad" data-source="parlamentari"></ol></div>
       <div class="card top" id="top-ev" data-embeddable><h3>Influență: eigenvector ponderat</h3><p class="mut">mare când semnezi des cu oameni care semnează ei înșiși des și cu mulți</p><ol data-draw="top" data-metric="eigenvector" data-source="parlamentari"></ol></div>
       <div class="card top" id="top-bw" data-embeddable><h3>Intermediere: betweenness ponderat</h3><p class="mut">cât de des stă pe cel mai scurt drum dintre alți doi parlamentari</p><ol data-draw="top" data-metric="betweenness" data-source="parlamentari"></ol></div>
@@ -126,7 +126,7 @@
   <section id="topuri-partide">
     <h2>Topuri pe partide</h2>
     <p class="mut" style="margin:4px 0 var(--cds-gap-sm)">Primii 10 din fiecare partid după <b data-draw="tp-met">—</b>; „Restul” reunește SOS RO, POT/UPR, minoritățile și neafiliații. Filtrul de cameră de sus se aplică și aici.</p>
-    <div style="margin-bottom:var(--cds-gap-md)"><label id="l-metp" class="mut" style="margin-right:6px">Indicator</label><span class="seg" role="group" aria-labelledby="l-metp" data-ctl="metp" style="flex-wrap:wrap"><button type="button" data-v="propuneri" aria-pressed="true">Propuneri</button><button type="button" data-v="prim_semnatar" aria-pressed="false">Prim semnatar</button><button type="button" data-v="centralitate_grad" aria-pressed="false">Grad</button><button type="button" data-v="closeness" aria-pressed="false">Closeness</button><button type="button" data-v="eigenvector" aria-pressed="false">Eigenvector</button><button type="button" data-v="betweenness" aria-pressed="false">Betweenness</button></span></div>
+    <div style="margin-bottom:var(--cds-gap-md)"><label id="l-metp" class="mut" style="margin-right:6px">Indicator</label><span class="seg" role="group" aria-labelledby="l-metp" data-ctl="metp" style="flex-wrap:wrap"><button type="button" data-v="propuneri" aria-pressed="true">Propuneri</button><button type="button" data-v="prim_semnatar" aria-pressed="false">Primul semnatar</button><button type="button" data-v="centralitate_grad" aria-pressed="false">Grad</button><button type="button" data-v="closeness" aria-pressed="false">Closeness</button><button type="button" data-v="eigenvector" aria-pressed="false">Eigenvector</button><button type="button" data-v="betweenness" aria-pressed="false">Betweenness</button></span></div>
     <div class="tops">
       <div class="card top" id="tp-aur" data-embeddable><h3><i class="dot" style="background:#8a5a30;margin-right:6px"></i>AUR</h3><ol data-draw="topp" data-grup="AUR" data-source="parlamentari"></ol></div>
       <div class="card top" id="tp-pnl" data-embeddable><h3><i class="dot" style="background:#d4a000;margin-right:6px"></i>PNL</h3><ol data-draw="topp" data-grup="PNL" data-source="parlamentari"></ol></div>
@@ -154,10 +154,10 @@
     <p>Analiza include 1.334 de propuneri legislative înregistrate în 2025–2026: 566 din 2025 și 768 din 2026. Sursele sunt <a href="https://www.senat.ro/FisaSenatori.aspx">registrul și dosarele Senatului</a> și <a href="https://www.cdep.ro/ords/pls/parlam/structura2015.de?cam=2&amp;idl=2&amp;leg=2024">registrul și dosarele Camerei Deputaților</a>. La Camera Deputaților, anul e cel al depunerii inițiale din B.P.I. (sau anul din registru, dacă data lipsește); la Senat, anul numărului de înregistrare. Au fost excluse trei dosare depuse inițial în 2024, deși au primit număr la Senat în 2025: L9/2025 (PL-x 427/2024), L27/2025 (PL-x 439/2024) și L41/2025 (PL-x 586/2024).</p>
     <p>Dosarele celor două Camere au fost deduplicate prin numărul B.P.I., când acesta se potrivea cu numărul de la Senat. Altfel, au fost reunite doar dacă aveau titlu normalizat identic și cel puțin 50% semnatari comuni din lista mai mică; titlurile identice fără semnatari comuni au rămas propuneri distincte. Rezultă 717 propuneri doar din Senat, 579 reunite din ambele Camere și 38 doar din Camera Deputaților.</p>
     <h3>Semnatarii și rețeaua</h3>
-    <p>Semnatarii vin din câmpul „Inițiatori” al Senatului și din grupurile de inițiatori din dosarele Camerei; la dosarele reunite, listele au fost cumulate. Trei propuneri au rămas fără listă de semnatari. După curățarea identităților sunt 33.944 de asocieri propunere–semnatar. Pentru fiecare propunere, fiecare pereche de semnatari primește o legătură neorientată, cu pondere mărită cu unu; rețeaua are 85.592 de perechi conectate.</p>
+    <p>Matricea de co-semnare e construită din listele oficiale de inițiatori/semnatari din dosarele Senatului (câmpul „Inițiatori”) și ale Camerei Deputaților (grupurile de inițiatori); la dosarele reunite, listele au fost cumulate. Trei propuneri au rămas fără listă de semnatari. După curățarea identităților sunt 33.944 de asocieri propunere–semnatar. Pentru fiecare propunere, fiecare pereche de semnatari primește o legătură neorientată, cu pondere mărită cu unu; rețeaua are 85.592 de perechi conectate.</p>
     <p>Lista parlamentarilor a fost verificată față de componența activă publicată de cele două Camere. Variantele de nume a cinci membri activi au fost reunite sub forma oficială. Au fost excluse cinci persoane cu mandat încheiat (Artimon Dan-Cătălin, Ciolacu Ion-Marcel, Jianu Florin-Nicolae, Mircea Florin, Năsui Claudiu-Iulius-Gavril), așa că semnăturile lor nu mai intră în rețea. Rămân 464 de parlamentari: 330 de deputați și 134 de senatori.</p>
     <h3>Primul semnatar</h3>
-    <p>„Primul semnatar” e primul nume din lista oficială de inițiatori asociată expunerii de motive din dosarul Camerei Deputaților sau, dacă nu există PDF la Cameră, primul din lista de inițiatori a Senatului. Reflectă ordinea publicată: semnăturile olografe nu au fost identificate sau validate (fără OCR sau verificare vizuală), iar ordinea nu arată cine a redactat propunerea. Pentru 614 propuneri există linkuri la PDF-uri în dosarele Camerei; pentru cele 720 înregistrate doar la Senat, adresa standard a expunerii nu a fost confirmată la verificarea HTTP, ceea ce nu înseamnă că documentul lipsește.</p>
+    <p>„Primul semnatar al expunerii” numără propunerile la care parlamentarul e primul nume din lista oficială de inițiatori. Indicatorul reflectă ordinea publicată, nu certifică ordinea semnăturilor de pe document: semnăturile olografe nu au fost identificate sau validate (fără OCR sau verificare vizuală), iar ordinea nu arată cine a redactat propunerea sau expunerea de motive.</p>
     <h3>Comunități și centralități</h3>
     <p>Comunitățile sunt calculate pe graful ponderat, cu networkx: Louvain (rezoluție 1, seed 42), greedy modularity (Clauset–Newman–Moore) și label propagation asincron ponderat (seed 42); modularitatea e calculată pe același graf. Un parlamentar fără co-semnături rămâne singur și nu e numărat ca o comunitate. Comunitatea unui partid e cea în care se află cei mai mulți membri ai săi.</p>
     <p>Gradul = parteneri distincți; centralitatea de grad = grad / 463; eigenvector ponderat pe componenta conectată; betweenness ponderat cu distanța unei legături = 1 / numărul de co-semnări, normalizat; closeness ponderat (Wasserman–Faust, cu aceeași distanță; valorile pot depăși 1 pentru că distanțele sunt sub 1); k-core pe graful binar. Benzile: nucleu = k maxim; semi-periferie I = k 270 și peste; semi-periferie II = k 250–269; periferie I = k 150–249; periferie II = k sub 150.</p>
@@ -167,10 +167,10 @@
   <p class="mut nota">© Adrian Hatos · Notă: realizat cu ChatGPT (web scraping, transformarea și analiza datelor) și Claude (realizarea și publicarea dashboardului).</p>
   <div class="wm" aria-hidden="true"><span>Adrian Hatos</span></div>
 </div>
-<script src="js/dash-shim.js?v=20261224"></script>
-<script src="js/date.js?v=20261224"></script>
-<script src="js/retea.js?v=20261224"></script>
-<script src="js/panouri.js?v=20261224"></script>
+<script src="js/dash-shim.js?v=20261224b"></script>
+<script src="js/date.js?v=20261224b"></script>
+<script src="js/retea.js?v=20261224b"></script>
+<script src="js/panouri.js?v=20261224b"></script>
 
 </body>
 </html>

@@ -177,7 +177,7 @@
     if (r['iese_' + S.alg] === 'Da') cm.append(t('span', ' — în afara comunității partidului'));
     el.append(cm);
     const figs = t('div', null, 'figs');
-    for (const [f, lab, fmt] of [['propuneri', 'propuneri co-semnate', X.fi], ['prim_semnatar', 'ca prim semnatar', X.fi], ['vecini', 'parteneri distincți', X.fi], ['centralitate_grad', 'centralitate de grad', X.ff(3)], ['closeness', 'closeness ponderat', X.ff(2)], ['eigenvector', 'eigenvector ponderat', X.ff(4)], ['betweenness', 'betweenness ponderat', X.ff(4)], ['kcore', 'k-core', X.fi], ['strength', 'co-semnări în total', X.fi]]) {
+    for (const [f, lab, fmt] of [['propuneri', 'propuneri co-semnate', X.fi], ['prim_semnatar', 'ca prim semnatar al expunerii', X.fi], ['vecini', 'parteneri distincți', X.fi], ['centralitate_grad', 'centralitate de grad', X.ff(3)], ['closeness', 'closeness ponderat', X.ff(2)], ['eigenvector', 'eigenvector ponderat', X.ff(4)], ['betweenness', 'betweenness ponderat', X.ff(4)], ['kcore', 'k-core', X.fi], ['strength', 'co-semnări în total', X.fi]]) {
       const c = t('div'); c.append(mk(t('b', fmt(+r[f])), f), t('span', lab, 'mut')); figs.append(c); }
     el.append(figs);
     if (M.status !== 'ok') return;
